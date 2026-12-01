@@ -1,0 +1,6 @@
+scenario,policy_lever,predicted_grad_6yr_delta_pp,target_cohort
+First-Year Advising & Retention Lift (+3 pp Retention),+3.0 percentage points first-year full-time retention,2.17,Public Doctoral R1 & R2
+Targeted Retention Intervention (+5 pp Retention),+5.0 percentage points first-year full-time retention,3.62,Public Doctoral & Master's
+"Need-Based Financial Aid Expansion (-$2,000 Avg Net Price)","-$2,000 average annual net price via institutional grants",-0.03,High-Pell Public Institutions
+Instructional Investment Reallocation (+15% Exp per FTE),+15% instructional expenditure per FTE student,0.83,Regional Public Master's
+Combined Retention (+4 pp) + Instructional (+10% Exp/FTE),+4.0 pp retention & +10% instructional investment,3.46,Comprehensive Public Universities

@@ -1,0 +1,11 @@
+carnegie_tier,institution_count,total_enrollment,avg_retention_pct,avg_grad_6yr_pct,avg_pell_pct,avg_net_price_usd,avg_inst_exp_per_fte_usd,avg_earnings_10yr_usd,bibliometric_linked_count,avg_2yr_citedness,avg_h_index
+Private Doctoral R1,38,364585,95.53,90.36,20.16,27797.0,52894.0,102507.0,36,5.25,977.4
+Private Baccalaureate,72,173570,87.19,75.44,25.44,28303.0,21176.0,74882.0,36,3.11,170.0
+Private Doctoral R2,37,257448,86.97,74.76,27.44,32925.0,17850.0,81662.0,36,3.41,303.3
+Public Doctoral R1,105,2632783,87.21,72.71,30.26,17639.0,16658.0,71329.0,85,4.12,656.3
+Private Doctoral/Master's,237,1460456,75.48,58.78,38.18,25773.0,10389.0,64109.0,46,2.87,159.2
+Public Doctoral R2,91,1136444,77.04,56.52,41.53,14711.0,12155.0,60156.0,80,3.41,277.9
+Public Doctoral/Master's,231,1544790,72.8,48.37,42.0,13724.0,9901.0,57206.0,74,3.18,165.0
+Private Specialized/Other,25,94796,79.98,44.58,52.27,32275.0,7669.0,72245.0,2,6.38,184.5
+Public Baccalaureate,43,151986,72.49,43.27,46.81,12627.0,11335.0,50689.0,2,2.96,177.0
+Public Specialized/Other,9,35737,79.22,40.04,38.2,18486.0,5591.0,69112.0,0,,

@@ -1,0 +1,195 @@
+{
+  "datasets": {
+    "college_scorecard_path": "data/raw/college_scorecard_4yr_us.json",
+    "college_scorecard_sha256": "7bbb5638a09ea13a014e47637954d005561f4907dca7728b64202e76eeb02317",
+    "college_scorecard_institutions": 898,
+    "openalex_path": "data/raw/openalex_us_universities.json",
+    "openalex_sha256": "72ddc483e943de2ae2cd8b4107e802865a0493b95e0d3850bf4daf30681816ea",
+    "openalex_source_institutions": 599,
+    "bibliometrics_linked_institutions": 397,
+    "yearly_citation_records": 6749
+  },
+  "scale_summary": {
+    "total_undergraduate_enrollment_tracked": 7916342,
+    "total_research_citations_tracked": 1084521018,
+    "carnegie_tiers_benchmarked": 10
+  },
+  "qa_summary": {
+    "total_checks": 12,
+    "passed_checks": 12,
+    "all_passed": true,
+    "checks": [
+      {
+        "id": "QA-01",
+        "name": "Source-to-Warehouse Row Parity",
+        "status": "PASS",
+        "observed": "898/898",
+        "rule": "dim == fact == unique source unitids"
+      },
+      {
+        "id": "QA-02",
+        "name": "Primary Key Uniqueness",
+        "status": "PASS",
+        "observed": "0",
+        "rule": "0 duplicate UNITIDs"
+      },
+      {
+        "id": "QA-03",
+        "name": "Foreign Key Integrity",
+        "status": "PASS",
+        "observed": "0",
+        "rule": "0 FK violations"
+      },
+      {
+        "id": "QA-04",
+        "name": "SQLite B-Tree Integrity",
+        "status": "PASS",
+        "observed": "ok",
+        "rule": "PRAGMA integrity_check == ok"
+      },
+      {
+        "id": "QA-05",
+        "name": "Rate Domain Bounds [0, 1]",
+        "status": "PASS",
+        "observed": "0",
+        "rule": "0 out-of-range rates"
+      },
+      {
+        "id": "QA-06",
+        "name": "Non-Negative Financial Fields",
+        "status": "PASS",
+        "observed": "0",
+        "rule": "0 negative net price / expenditure rows"
+      },
+      {
+        "id": "QA-07",
+        "name": "6-Yr Graduation Coverage",
+        "status": "PASS",
+        "observed": "99.22%",
+        "rule": ">= 80% non-null coverage"
+      },
+      {
+        "id": "QA-08",
+        "name": "First-Year Retention Coverage",
+        "status": "PASS",
+        "observed": "99.0%",
+        "rule": ">= 80% non-null coverage"
+      },
+      {
+        "id": "QA-09",
+        "name": "Pell Financial Aid Coverage",
+        "status": "PASS",
+        "observed": "99.89%",
+        "rule": ">= 80% non-null coverage"
+      },
+      {
+        "id": "QA-10",
+        "name": "Bibliometric Crosswalk Linkage",
+        "status": "PASS",
+        "observed": "397",
+        "rule": ">= 200 U.S. universities matched to OpenAlex"
+      },
+      {
+        "id": "QA-11",
+        "name": "Multi-Year Citation Time Series",
+        "status": "PASS",
+        "observed": "6749",
+        "rule": ">= 2,000 institution-year bibliometric rows"
+      },
+      {
+        "id": "QA-12",
+        "name": "Carnegie Tier Mapping Completeness",
+        "status": "PASS",
+        "observed": "0",
+        "rule": "0 unmapped Carnegie peer tiers"
+      }
+    ]
+  },
+  "statistical_model": {
+    "n_observations": 882,
+    "r_squared": 0.7545,
+    "adj_r_squared": 0.7528,
+    "cv_5fold_ols_mae_pp": 6.05,
+    "cv_5fold_baseline_mae_pp": 15.2,
+    "cv_5fold_mae_reduction_pct": 60.19,
+    "cv_5fold_ols_rmse_pp": 9.3,
+    "cv_5fold_baseline_rmse_pp": 18.78,
+    "cv_5fold_rmse_reduction_pct": 50.45,
+    "coefficients": [
+      {
+        "feature": "intercept",
+        "coefficient": -0.423233,
+        "std_error": 0.062919,
+        "t_stat": -6.727
+      },
+      {
+        "feature": "retention_rate_ft",
+        "coefficient": 0.723253,
+        "std_error": 0.036071,
+        "t_stat": 20.051
+      },
+      {
+        "feature": "pell_grant_rate",
+        "coefficient": -0.269363,
+        "std_error": 0.025818,
+        "t_stat": -10.433
+      },
+      {
+        "feature": "net_price_10k_usd",
+        "coefficient": 0.001457,
+        "std_error": 0.004511,
+        "t_stat": 0.323
+      },
+      {
+        "feature": "log10_instructional_exp_per_fte",
+        "coefficient": 0.137474,
+        "std_error": 0.015587,
+        "t_stat": 8.82
+      },
+      {
+        "feature": "log10_total_citations",
+        "coefficient": 0.008913,
+        "std_error": 0.001272,
+        "t_stat": 7.005
+      },
+      {
+        "feature": "is_public_sector",
+        "coefficient": -0.061806,
+        "std_error": 0.008384,
+        "t_stat": -7.372
+      }
+    ]
+  },
+  "policy_scenarios": [
+    {
+      "scenario": "First-Year Advising & Retention Lift (+3 pp Retention)",
+      "policy_lever": "+3.0 percentage points first-year full-time retention",
+      "predicted_grad_6yr_delta_pp": 2.17,
+      "target_cohort": "Public Doctoral R1 & R2"
+    },
+    {
+      "scenario": "Targeted Retention Intervention (+5 pp Retention)",
+      "policy_lever": "+5.0 percentage points first-year full-time retention",
+      "predicted_grad_6yr_delta_pp": 3.62,
+      "target_cohort": "Public Doctoral & Master's"
+    },
+    {
+      "scenario": "Need-Based Financial Aid Expansion (-$2,000 Avg Net Price)",
+      "policy_lever": "-$2,000 average annual net price via institutional grants",
+      "predicted_grad_6yr_delta_pp": -0.03,
+      "target_cohort": "High-Pell Public Institutions"
+    },
+    {
+      "scenario": "Instructional Investment Reallocation (+15% Exp per FTE)",
+      "policy_lever": "+15% instructional expenditure per FTE student",
+      "predicted_grad_6yr_delta_pp": 0.83,
+      "target_cohort": "Regional Public Master's"
+    },
+    {
+      "scenario": "Combined Retention (+4 pp) + Instructional (+10% Exp/FTE)",
+      "policy_lever": "+4.0 pp retention & +10% instructional investment",
+      "predicted_grad_6yr_delta_pp": 3.46,
+      "target_cohort": "Comprehensive Public Universities"
+    }
+  ]
+}

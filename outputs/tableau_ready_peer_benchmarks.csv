@@ -1,0 +1,892 @@
+unitid,carnegie_tier,sector_label,state_code,enrollment_size,retention_pct,grad_6yr_pct,peer_p75_grad_pct,gap_to_top_quartile_pp,pell_pct,avg_net_price_usd,grad_pts_per_10k_net_price,total_citations,two_yr_citedness
+234207,Private Baccalaureate,Private Nonprofit,VA,1881,96.61,95.89,86.17,-9.72,14.0,25279.0,37.93,102257,2.24
+168342,Private Baccalaureate,Private Nonprofit,MA,2076,96.85,95.25,86.17,-9.08,16.17,15157.0,62.84,384133,2.86
+161004,Private Baccalaureate,Private Nonprofit,ME,1873,96.83,92.77,86.17,-6.6,20.31,15595.0,59.49,152126,2.29
+164465,Private Baccalaureate,Private Nonprofit,MA,1911,97.34,92.55,86.17,-6.38,25.24,19536.0,47.37,237278,2.6
+230959,Private Baccalaureate,Private Nonprofit,VT,2738,93.66,92.52,86.17,-6.35,19.06,32102.0,28.82,192801,2.58
+189097,Private Baccalaureate,Private Nonprofit,NY,3264,96.57,91.65,86.17,-5.48,18.07,28930.0,31.68,237936,1.91
+168218,Private Baccalaureate,Private Nonprofit,MA,2300,96.5,90.85,86.17,-4.68,24.72,23995.0,37.86,351211,4.92
+173902,Private Baccalaureate,Private Nonprofit,MN,2131,92.28,90.84,86.17,-4.67,17.45,27851.0,32.62,135056,1.86
+198385,Private Baccalaureate,Private Nonprofit,NC,1867,94.61,90.1,86.17,-3.93,20.28,15060.0,59.83,74156,2.66
+130697,Private Baccalaureate,Private Nonprofit,CT,3067,94.88,89.99,86.17,-3.82,14.17,23014.0,39.1,477578,2.98
+191515,Private Baccalaureate,Private Nonprofit,NY,2030,94.81,89.85,86.17,-3.68,20.14,25793.0,34.84,119156,1.56
+190099,Private Baccalaureate,Private Nonprofit,NY,3180,93.43,88.8,86.17,-2.63,14.59,29409.0,30.19,235165,2.15
+173258,Private Baccalaureate,Private Nonprofit,MN,2086,96.47,88.57,86.17,-2.4,20.14,25295.0,35.01,256224,6.07
+197133,Private Baccalaureate,Private Nonprofit,NY,2444,94.9,88.57,86.17,-2.4,24.41,36924.0,23.99,152478,2.97
+161086,Private Baccalaureate,Private Nonprofit,ME,2407,93.65,86.97,86.17,-0.8,16.38,19835.0,43.85,168270,6.06
+233374,Private Baccalaureate,Private Nonprofit,VA,2980,90.75,86.54,86.17,-0.37,20.23,34256.0,25.26,270140,2.35
+166124,Private Baccalaureate,Private Nonprofit,MA,3106,94.78,86.37,86.17,-0.2,16.21,38829.0,22.24,125242,1.99
+126678,Private Baccalaureate,Private Nonprofit,CO,2014,93.62,86.17,86.17,0.0,16.45,27951.0,30.83,94550,1.06
+167835,Private Baccalaureate,Private Nonprofit,MA,2544,94.3,85.78,86.17,0.39,22.05,25519.0,33.61,294022,2.15
+213385,Private Baccalaureate,Private Nonprofit,PA,2757,89.67,85.39,86.17,0.78,13.73,35879.0,23.8,145727,6.16
+211291,Private Baccalaureate,Private Nonprofit,PA,3876,93.68,84.82,86.17,1.35,14.77,50021.0,16.96,252741,1.88
+174844,Private Baccalaureate,Private Nonprofit,MN,3093,92.23,83.23,86.17,2.94,24.2,21546.0,38.63,0,0.0
+130590,Private Baccalaureate,Private Nonprofit,CT,2146,89.95,83.1,86.17,3.07,15.52,37004.0,22.46,82722,2.06
+166939,Private Baccalaureate,Private Nonprofit,MA,2169,88.59,82.26,86.17,3.91,25.76,30861.0,26.66,202428,3.89
+229267,Private Baccalaureate,Private Nonprofit,TX,2505,92.87,82.14,86.17,4.03,22.88,22962.0,35.77,277538,2.32
+149781,Private Baccalaureate,Private Nonprofit,IL,2121,92.59,82.08,86.17,4.09,30.7,26059.0,31.5,0,0.0
+195526,Private Baccalaureate,Private Nonprofit,NY,2694,89.65,81.86,86.17,4.31,15.16,31829.0,25.72,138696,3.72
+128902,Private Baccalaureate,Private Nonprofit,CT,1937,89.73,81.69,86.17,4.48,17.79,35960.0,22.72,122436,0.66
+221351,Private Baccalaureate,Private Nonprofit,TN,1836,92.32,81.24,86.17,4.93,19.34,28776.0,28.23,0,0.0
+196866,Private Baccalaureate,Private Nonprofit,NY,2046,90.18,80.91,86.17,5.26,19.47,28128.0,28.76,156576,2.61
+204501,Private Baccalaureate,Private Nonprofit,OH,2887,91.0,80.89,86.17,5.28,13.23,41987.0,19.27,191029,7.62
+212805,Private Baccalaureate,Private Nonprofit,PA,2216,88.33,80.78,86.17,5.39,0.0,,,0,0.0
+183239,Private Baccalaureate,Private Nonprofit,NH,2087,88.13,80.35,86.17,5.82,16.28,34382.0,23.37,0,0.0
+218973,Private Baccalaureate,Private Nonprofit,SC,1816,90.98,80.3,86.17,5.87,20.79,23144.0,34.7,0,0.0
+120254,Private Baccalaureate,Private Nonprofit,CA,1877,89.85,79.18,86.17,6.99,19.84,37470.0,21.13,122659,3.1
+212577,Private Baccalaureate,Private Nonprofit,PA,1799,90.24,79.11,86.17,7.06,17.42,33445.0,23.65,168924,7.81
+195216,Private Baccalaureate,Private Nonprofit,NY,1918,90.83,78.64,86.17,7.53,24.22,31355.0,25.08,0,0.0
+212674,Private Baccalaureate,Private Nonprofit,PA,2099,91.21,78.58,86.17,7.59,23.35,33015.0,23.8,93062,0.64
+216278,Private Baccalaureate,Private Nonprofit,PA,2163,86.33,78.55,86.17,7.62,29.7,28585.0,27.48,0,0.0
+202523,Private Baccalaureate,Private Nonprofit,OH,2380,88.52,78.24,86.17,7.93,14.66,40163.0,19.48,79803,4.81
+150400,Private Baccalaureate,Private Nonprofit,IN,1905,88.58,78.01,86.17,8.16,20.03,19916.0,39.17,0,0.0
+152530,Private Baccalaureate,Private Nonprofit,IN,2025,89.29,77.78,86.17,8.39,18.78,26508.0,29.34,0,0.0
+170301,Private Baccalaureate,Private Nonprofit,MI,3288,88.37,77.73,86.17,8.44,20.91,26392.0,29.45,116842,1.33
+173647,Private Baccalaureate,Private Nonprofit,MN,1878,87.98,77.26,86.17,8.91,24.04,24148.0,31.99,0,0.0
+141060,Private Baccalaureate,Private Nonprofit,GA,3414,94.09,76.65,86.17,9.52,33.1,46089.0,16.63,0,0.0
+218070,Private Baccalaureate,Private Nonprofit,SC,2379,90.61,73.92,86.17,12.25,15.4,31764.0,23.27,95089,1.9
+209056,Private Baccalaureate,Private Nonprofit,OR,2120,88.81,73.91,86.17,12.26,24.92,34286.0,21.56,95107,1.77
+167996,Private Baccalaureate,Private Nonprofit,MA,2528,83.96,73.77,86.17,12.4,19.18,36082.0,20.45,0,0.0
+212009,Private Baccalaureate,Private Nonprofit,PA,2273,91.98,73.67,86.17,12.5,17.09,28634.0,25.73,0,0.0
+146481,Private Baccalaureate,Private Nonprofit,IL,1813,89.88,72.75,86.17,13.42,34.12,24987.0,29.12,0,0.0
+143084,Private Baccalaureate,Private Nonprofit,IL,2490,82.11,72.57,86.17,13.6,28.03,21153.0,34.31,0,0.0
+168281,Private Baccalaureate,Private Nonprofit,MA,1773,82.18,72.38,86.17,13.79,26.22,31147.0,23.24,0,0.0
+198695,Private Baccalaureate,Private Nonprofit,NC,5129,85.35,71.71,86.17,14.46,15.95,41019.0,17.48,0,0.0
+191630,Private Baccalaureate,Private Nonprofit,NY,1786,86.36,71.12,86.17,15.05,27.03,31617.0,22.49,0,0.0
+204635,Private Baccalaureate,Private Nonprofit,OH,2489,84.33,71.05,86.17,15.12,24.65,23969.0,29.64,0,0.0
+152567,Private Baccalaureate,Private Nonprofit,IN,2324,79.94,69.85,86.17,16.32,17.24,19748.0,35.37,0,0.0
+173300,Private Baccalaureate,Private Nonprofit,MN,1829,83.56,69.77,86.17,16.4,25.86,22280.0,31.32,0,0.0
+189088,Private Baccalaureate,Private Nonprofit,NY,2414,84.58,69.29,86.17,16.88,23.01,27126.0,25.54,113742,6.59
+104586,Private Baccalaureate,Private Nonprofit,AZ,3218,82.16,69.02,86.17,17.15,20.01,38102.0,18.11,0,0.0
+133492,Private Baccalaureate,Private Nonprofit,FL,1888,75.84,68.97,86.17,17.2,25.57,42037.0,16.41,0,0.0
+154712,Private Baccalaureate,Private Nonprofit,KS,2272,83.23,64.89,86.17,21.28,22.25,24687.0,26.29,0,0.0
+165671,Private Baccalaureate,Private Nonprofit,MA,1854,78.58,63.92,86.17,22.25,29.18,27196.0,23.5,0,0.0
+138868,Private Baccalaureate,Private Nonprofit,GA,1996,74.13,59.6,86.17,26.57,49.81,24955.0,23.88,0,0.0
+140553,Private Baccalaureate,Private Nonprofit,GA,2844,86.91,57.19,86.17,28.98,48.58,38655.0,14.79,0,0.0
+193399,Private Baccalaureate,Private Nonprofit,NY,2692,73.05,52.38,86.17,33.79,47.71,19758.0,26.51,0,0.0
+133711,Private Baccalaureate,Private Nonprofit,FL,2391,75.53,51.8,86.17,34.37,32.79,31717.0,16.33,0,0.0
+230047,Private Baccalaureate,Private Nonprofit,HI,2889,73.54,49.28,86.17,36.89,14.83,17608.0,27.99,0,0.0
+242662,Private Baccalaureate,Private Nonprofit,PR,2404,68.65,42.07,86.17,44.1,81.77,9683.0,43.45,0,0.0
+127945,Private Baccalaureate,Private For-Profit,CO,2050,53.98,36.54,86.17,49.63,60.58,32562.0,11.22,0,0.0
+242705,Private Baccalaureate,Private Nonprofit,PR,3476,73.87,35.76,86.17,50.41,83.12,9597.0,37.26,0,0.0
+132602,Private Baccalaureate,Private Nonprofit,FL,2732,61.75,34.17,86.17,52.0,83.67,13059.0,26.17,0,0.0
+492962,Private Baccalaureate,Private Nonprofit,IN,2686,54.55,9.52,86.17,76.65,57.07,20111.0,4.73,0,0.0
+186131,Private Doctoral R1,Private Nonprofit,NJ,5709,98.35,97.37,95.31,-2.06,24.02,7815.0,124.59,14099409,8.63
+166027,Private Doctoral R1,Private Nonprofit,MA,7601,98.3,97.08,95.31,-1.77,19.93,19148.0,50.7,68174124,6.43
+215062,Private Doctoral R1,Private Nonprofit,PA,10650,98.88,96.88,95.31,-1.57,19.56,29577.0,32.76,24898292,5.72
+130794,Private Doctoral R1,Private Nonprofit,CT,6758,98.78,96.32,95.31,-1.01,23.76,11340.0,84.94,22792684,5.46
+198419,Private Doctoral R1,Private Nonprofit,NC,6442,97.93,96.13,95.31,-0.82,18.72,23706.0,40.55,14812677,4.83
+147767,Private Doctoral R1,Private Nonprofit,IL,9201,98.1,96.11,95.31,-0.8,21.41,34420.0,27.92,17091969,6.01
+166683,Private Doctoral R1,Private Nonprofit,MA,4535,99.08,95.73,95.31,-0.42,23.79,14815.0,64.62,31337963,8.58
+217156,Private Doctoral R1,Private Nonprofit,RI,7226,98.82,95.64,95.31,-0.33,16.51,26976.0,35.45,8382534,5.13
+152080,Private Doctoral R1,Private Nonprofit,IN,8818,99.08,95.36,95.31,-0.05,16.81,25339.0,37.63,3849829,4.56
+227757,Private Doctoral R1,Private Nonprofit,TX,4776,97.41,95.31,95.31,0.0,21.72,11164.0,85.37,4389846,6.45
+182670,Private Doctoral R1,Private Nonprofit,NH,4541,98.42,95.29,95.31,0.02,17.34,26707.0,35.68,4244290,3.56
+190150,Private Doctoral R1,Private Nonprofit,NY,8973,98.0,95.17,95.31,0.14,25.43,15370.0,61.92,0,0.0
+144050,Private Doctoral R1,Private Nonprofit,IL,7569,99.26,95.01,95.31,0.3,17.31,16776.0,56.63,17455852,5.34
+190415,Private Doctoral R1,Private Nonprofit,NY,15995,98.38,94.55,95.31,0.76,21.97,33934.0,27.86,20325414,5.18
+211440,Private Doctoral R1,Private Nonprofit,PA,7304,98.0,94.31,95.31,1.0,19.25,35780.0,26.36,10042393,10.36
+131496,Private Doctoral R1,Private Nonprofit,DC,7569,96.75,94.3,95.31,1.01,12.77,33661.0,28.01,3284557,3.2
+168148,Private Doctoral R1,Private Nonprofit,MA,7061,95.5,93.61,95.31,1.7,14.48,38797.0,24.13,6099141,5.1
+162928,Private Doctoral R1,Private Nonprofit,MD,5693,98.09,93.43,95.31,1.88,22.75,18431.0,50.69,29356050,5.81
+179867,Private Doctoral R1,Private Nonprofit,MO,7857,94.95,92.75,95.31,2.56,22.02,13360.0,69.42,16235880,5.08
+221999,Private Doctoral R1,Private Nonprofit,TN,7208,96.34,92.62,95.31,2.69,24.81,15497.0,59.77,9166174,5.45
+243744,Private Doctoral R1,Private Nonprofit,CA,7554,98.18,91.64,95.31,3.67,21.89,12307.0,74.46,38371971,8.02
+139658,Private Doctoral R1,Private Nonprofit,GA,7298,95.7,91.03,95.31,4.28,20.59,16754.0,54.33,11108485,4.71
+167358,Private Doctoral R1,Private Nonprofit,MA,17326,96.9,90.67,95.31,4.64,15.99,17850.0,50.8,3585926,5.98
+123961,Private Doctoral R1,Private Nonprofit,CA,20443,95.93,90.22,95.31,5.09,26.58,33056.0,27.29,13800284,5.43
+164924,Private Doctoral R1,Private Nonprofit,MA,10085,96.02,89.81,95.31,5.5,17.31,38930.0,23.07,2121647,4.36
+164988,Private Doctoral R1,Private Nonprofit,MA,18248,94.72,89.54,95.31,5.77,21.44,36503.0,24.53,11916083,4.63
+193900,Private Doctoral R1,Private Nonprofit,NY,28663,95.77,87.83,95.31,7.48,20.1,35737.0,24.58,16185954,5.92
+201645,Private Doctoral R1,Private Nonprofit,OH,6437,92.14,87.37,95.31,7.94,19.18,44622.0,19.58,8340505,4.58
+160755,Private Doctoral R1,Private Nonprofit,LA,7767,92.55,86.9,95.31,8.41,13.56,40693.0,21.36,0,0.0
+135726,Private Doctoral R1,Private Nonprofit,FL,12913,93.77,83.58,95.31,11.73,17.52,36483.0,22.91,6970698,4.26
+195030,Private Doctoral R1,Private Nonprofit,NY,6331,90.69,83.37,95.31,11.94,20.21,34347.0,24.27,8634285,4.88
+131469,Private Doctoral R1,Private Nonprofit,DC,11182,92.23,82.53,95.31,12.78,19.95,35760.0,23.08,4214584,4.34
+223232,Private Doctoral R1,Private Nonprofit,TX,14785,90.95,82.26,95.31,13.05,16.45,44441.0,18.51,1087789,1.37
+165015,Private Doctoral R1,Private Nonprofit,MA,3618,87.02,81.0,95.31,14.31,20.04,30606.0,26.47,2078668,4.9
+196413,Private Doctoral R1,Private Nonprofit,NY,15477,90.13,80.51,95.31,14.8,19.33,43336.0,18.58,2640503,3.51
+194824,Private Doctoral R1,Private Nonprofit,NY,5714,90.72,80.28,95.31,15.03,21.95,32758.0,24.51,2258998,3.16
+212054,Private Doctoral R1,Private Nonprofit,PA,13233,89.51,77.94,95.31,17.37,31.75,37529.0,20.77,3019566,4.55
+127060,Private Doctoral R1,Private Nonprofit,CO,6025,88.94,74.21,95.31,21.1,17.9,31961.0,23.22,1047092,3.46
+216597,Private Doctoral R2,Private Nonprofit,PA,6938,95.06,92.81,81.07,-11.74,15.09,41536.0,22.34,635261,3.68
+199847,Private Doctoral R2,Private Nonprofit,NC,5485,92.56,90.29,81.07,-9.22,11.91,28165.0,32.06,3615903,4.09
+168421,Private Doctoral R2,Private Nonprofit,MA,5447,93.66,89.97,81.07,-8.9,14.59,43885.0,20.5,734175,5.33
+186867,Private Doctoral R2,Private Nonprofit,NJ,4222,93.64,88.74,81.07,-7.67,24.06,37396.0,23.73,612718,5.29
+228875,Private Doctoral R2,Private Nonprofit,TX,11026,92.87,85.54,81.07,-4.47,19.31,35045.0,24.41,556821,3.39
+213543,Private Doctoral R2,Private Nonprofit,PA,5898,93.7,85.2,81.07,-4.13,21.06,25272.0,33.71,1420054,5.56
+181002,Private Doctoral R2,Private Nonprofit,NE,4348,94.15,83.18,81.07,-2.11,13.8,32456.0,25.63,958342,2.57
+111948,Private Doctoral R2,Private Nonprofit,CA,7478,91.81,82.89,81.07,-1.82,23.92,46708.0,17.75,297922,3.24
+228246,Private Doctoral R2,Private Nonprofit,TX,7277,90.52,82.74,81.07,-1.67,17.8,39816.0,20.78,1390397,4.57
+122436,Private Doctoral R2,Private Nonprofit,CA,5671,91.4,81.07,81.07,0.0,27.91,29539.0,27.45,246732,1.74
+191241,Private Doctoral R2,Private Nonprofit,NY,10512,88.52,80.88,81.07,0.19,27.56,42760.0,18.91,720178,2.4
+230038,Private Doctoral R2,Private Nonprofit,UT,32952,90.97,80.75,81.07,0.32,35.02,13397.0,60.27,2276681,1.03
+202480,Private Doctoral R2,Private Nonprofit,OH,7682,89.06,80.32,81.07,0.75,19.47,30366.0,26.45,441048,2.67
+239105,Private Doctoral R2,Private Nonprofit,WI,7660,90.97,79.38,81.07,1.69,21.21,30561.0,25.97,822914,3.93
+179159,Private Doctoral R2,Private Nonprofit,MO,7267,87.84,78.99,81.07,2.08,20.04,29674.0,26.62,2174641,3.08
+117946,Private Doctoral R2,Private Nonprofit,CA,7094,88.58,78.79,81.07,2.28,17.9,50518.0,15.6,231178,2.21
+165334,Private Doctoral R2,Private Nonprofit,MA,2214,86.17,76.54,81.07,4.53,26.88,29446.0,25.99,600370,3.4
+212106,Private Doctoral R2,Private Nonprofit,PA,5350,84.15,76.29,81.07,4.78,25.02,37704.0,20.23,363043,2.61
+131283,Private Doctoral R2,Private Nonprofit,DC,3154,86.51,75.86,81.07,5.21,25.84,32543.0,23.31,621484,3.85
+131159,Private Doctoral R2,Private Nonprofit,DC,7266,88.2,74.79,81.07,6.28,18.0,41302.0,18.11,895334,1.51
+131520,Private Doctoral R2,Private Nonprofit,DC,10108,90.88,73.51,81.07,7.56,40.98,33002.0,22.27,723602,3.61
+140447,Private Doctoral R2,Private Nonprofit,GA,4500,82.16,72.29,81.07,8.78,40.0,24778.0,29.18,210297,3.8
+146719,Private Doctoral R2,Private Nonprofit,IL,11737,81.67,72.08,81.07,8.99,29.69,36340.0,19.83,1608911,3.36
+190044,Private Doctoral R2,Private Nonprofit,NY,2196,84.78,71.95,81.07,9.12,22.74,32137.0,22.39,636759,4.25
+216366,Private Doctoral R2,Private Nonprofit,PA,3755,82.46,71.22,81.07,9.85,40.85,25555.0,27.87,2933644,3.45
+145725,Private Doctoral R2,Private Nonprofit,IL,2833,85.96,71.03,81.07,10.04,38.21,22443.0,31.65,1048338,6.05
+186584,Private Doctoral R2,Private Nonprofit,NJ,6036,81.45,70.49,81.07,10.58,36.65,31552.0,22.34,195802,1.77
+195003,Private Doctoral R2,Private Nonprofit,NY,13215,88.79,70.39,81.07,10.68,31.25,37405.0,18.82,902202,5.86
+207971,Private Doctoral R2,Private Nonprofit,OK,2813,92.11,68.9,81.07,12.17,29.7,13511.0,51.0,391417,3.15
+193654,Private Doctoral R2,Private Nonprofit,NY,6563,84.76,67.81,81.07,13.26,18.2,48163.0,14.08,316915,2.66
+144740,Private Doctoral R2,Private Nonprofit,IL,14090,85.5,67.24,81.07,13.83,38.29,27308.0,24.62,585320,2.85
+109785,Private Doctoral R2,Private Nonprofit,CA,2759,84.02,63.04,81.07,18.03,44.7,22597.0,27.9,0,0.0
+136215,Private Doctoral R2,Private Nonprofit,FL,7240,75.64,61.79,81.07,19.28,40.17,27714.0,22.3,622407,2.35
+161457,Private Doctoral R2,Private Nonprofit,ME,2135,79.42,61.78,81.07,19.29,14.11,38617.0,16.0,191081,1.66
+192448,Private Doctoral R2,Private Nonprofit,NY,5520,77.19,59.47,81.07,21.6,18.29,23862.0,24.92,218031,2.07
+133881,Private Doctoral R2,Private Nonprofit,FL,3404,79.95,59.3,81.07,21.77,30.04,36511.0,16.24,532813,4.38
+138947,Private Doctoral R2,Private Nonprofit,GA,3603,70.7,38.7,81.07,42.37,74.92,38626.0,10.02,116144,5.2
+125231,Private Doctoral/Master's,Private For-Profit,MN,9136,0.0,100.0,70.13,-29.87,63.52,29899.0,33.45,123077,0.75
+217493,Private Doctoral/Master's,Private Nonprofit,RI,2084,95.04,91.67,70.13,-21.54,17.01,50513.0,18.15,0,0.0
+164739,Private Doctoral/Master's,Private Nonprofit,MA,4474,92.68,87.91,70.13,-17.78,20.04,38969.0,22.56,229619,3.54
+122931,Private Doctoral/Master's,Private Nonprofit,CA,6552,93.92,87.29,70.13,-17.16,14.13,36116.0,24.17,497175,3.36
+197708,Private Doctoral/Master's,Private Nonprofit,NY,2852,91.53,86.77,70.13,-16.64,15.63,49210.0,17.63,1140526,2.15
+217402,Private Doctoral/Master's,Private Nonprofit,RI,4229,93.95,86.41,70.13,-16.28,15.42,49594.0,17.42,78142,1.44
+235316,Private Doctoral/Master's,Private Nonprofit,WA,5198,92.9,85.45,70.13,-15.32,18.65,32750.0,26.09,84797,1.71
+129242,Private Doctoral/Master's,Private Nonprofit,CT,5373,91.29,85.32,70.13,-15.19,9.27,49906.0,17.1,222777,2.69
+215929,Private Doctoral/Master's,Private Nonprofit,PA,3554,85.38,81.89,70.13,-11.76,27.48,32132.0,25.49,86297,1.95
+212197,Private Doctoral/Master's,Private Nonprofit,PA,1868,83.72,81.52,70.13,-11.39,26.69,25682.0,31.74,0,0.0
+198516,Private Doctoral/Master's,Private Nonprofit,NC,6452,89.8,81.37,70.13,-11.24,12.69,35785.0,22.74,102907,2.29
+215770,Private Doctoral/Master's,Private Nonprofit,PA,4948,88.68,81.12,70.13,-10.99,23.28,33840.0,23.97,0,0.0
+217165,Private Doctoral/Master's,Private Nonprofit,RI,3194,86.91,81.01,70.13,-10.88,16.72,39186.0,20.67,89808,1.49
+109651,Private Doctoral/Master's,Private Nonprofit,CA,2017,85.94,80.88,70.13,-10.75,24.48,48389.0,16.71,0,0.0
+192819,Private Doctoral/Master's,Private Nonprofit,NY,5182,86.09,80.63,70.13,-10.5,17.64,42789.0,18.84,0,0.0
+209825,Private Doctoral/Master's,Private Nonprofit,OR,2957,88.32,80.5,70.13,-10.37,30.94,28803.0,27.95,74666,2.1
+165662,Private Doctoral/Master's,Private Nonprofit,MA,3870,87.36,80.41,70.13,-10.28,19.98,49215.0,16.34,0,0.0
+130226,Private Doctoral/Master's,Private Nonprofit,CT,6531,89.12,78.6,70.13,-8.47,20.36,41729.0,18.84,118956,2.81
+121150,Private Doctoral/Master's,Private Nonprofit,CA,3553,87.57,78.39,70.13,-8.26,23.87,48065.0,16.31,168219,2.38
+213996,Private Doctoral/Master's,Private Nonprofit,PA,2259,88.57,78.22,70.13,-8.09,24.9,25955.0,30.14,0,0.0
+197151,Private Doctoral/Master's,Private For-Profit,NY,3244,85.48,77.84,70.13,-7.71,19.14,59593.0,13.06,0,0.0
+102049,Private Doctoral/Master's,Private Nonprofit,AL,4206,92.87,77.81,70.13,-7.68,14.92,32950.0,23.61,0,0.0
+136950,Private Doctoral/Master's,Private Nonprofit,FL,2631,85.24,77.76,70.13,-7.63,26.36,36204.0,21.48,72288,1.93
+150163,Private Doctoral/Master's,Private Nonprofit,IN,4317,87.49,77.36,70.13,-7.23,18.76,37499.0,20.63,90705,1.81
+121309,Private Doctoral/Master's,Private Nonprofit,CA,3188,85.54,77.09,70.13,-6.96,25.75,40555.0,19.01,0,0.0
+130253,Private Doctoral/Master's,Private Nonprofit,CT,7087,83.08,76.79,70.13,-6.66,18.67,45827.0,16.76,0,0.0
+169080,Private Doctoral/Master's,Private Nonprofit,MI,3193,86.76,76.77,70.13,-6.64,22.2,21122.0,36.35,0,0.0
+205957,Private Doctoral/Master's,Private Nonprofit,OH,2901,87.48,76.16,70.13,-6.03,30.15,24629.0,30.92,0,0.0
+163046,Private Doctoral/Master's,Private Nonprofit,MD,3869,87.11,75.16,70.13,-5.03,23.73,34082.0,22.05,165058,1.89
+195474,Private Doctoral/Master's,Private Nonprofit,NY,3409,82.69,75.09,70.13,-4.96,29.71,33934.0,22.13,0,0.0
+203368,Private Doctoral/Master's,Private Nonprofit,OH,2274,82.88,74.34,70.13,-4.21,25.35,27167.0,27.36,82352,1.67
+201654,Private Doctoral/Master's,Private Nonprofit,OH,4024,89.58,74.29,70.13,-4.16,19.62,23335.0,31.84,0,0.0
+214157,Private Doctoral/Master's,Private Nonprofit,PA,1949,79.17,74.24,70.13,-4.11,36.32,35264.0,21.05,0,0.0
+195720,Private Doctoral/Master's,Private Nonprofit,NY,2565,86.42,74.21,70.13,-4.08,31.19,29743.0,24.95,0,0.0
+165699,Private Doctoral/Master's,Private Nonprofit,MA,3125,84.36,73.76,70.13,-3.63,16.43,39219.0,18.81,0,0.0
+169716,Private Doctoral/Master's,Private Nonprofit,MI,2438,83.49,73.74,70.13,-3.61,32.47,13469.0,54.75,86387,1.9
+174914,Private Doctoral/Master's,Private Nonprofit,MN,6245,88.45,73.73,70.13,-3.6,27.53,31532.0,23.38,0,0.0
+219000,Private Doctoral/Master's,Private Nonprofit,SD,1965,86.12,73.49,70.13,-3.36,23.41,23283.0,31.56,0,0.0
+143358,Private Doctoral/Master's,Private Nonprofit,IL,3574,82.65,73.47,70.13,-3.34,37.26,22469.0,32.7,144361,2.8
+120883,Private Doctoral/Master's,Private Nonprofit,CA,3204,88.46,73.02,70.13,-2.89,40.26,24186.0,30.19,272663,3.44
+164748,Private Doctoral/Master's,Private Nonprofit,MA,7468,88.57,72.98,70.13,-2.85,18.28,47587.0,15.34,0,0.0
+217536,Private Doctoral/Master's,Private Nonprofit,RI,2121,82.79,72.94,70.13,-2.81,18.59,36528.0,19.97,0,0.0
+193584,Private Doctoral/Master's,Private Nonprofit,NY,1873,84.82,72.67,70.13,-2.54,30.87,30265.0,24.01,0,0.0
+185572,Private Doctoral/Master's,Private Nonprofit,NJ,3684,79.86,72.21,70.13,-2.08,34.69,30978.0,23.31,83495,2.78
+173160,Private Doctoral/Master's,Private Nonprofit,MN,1871,85.71,72.07,70.13,-1.94,20.18,30995.0,23.25,0,0.0
+217633,Private Doctoral/Master's,Private Nonprofit,SC,3183,81.86,71.74,70.13,-1.61,25.55,24068.0,29.81,0,0.0
+191968,Private Doctoral/Master's,Private Nonprofit,NY,4242,84.67,71.68,70.13,-1.55,22.21,33233.0,21.57,133380,1.72
+217749,Private Doctoral/Master's,Private Nonprofit,SC,2005,82.45,71.32,70.13,-1.19,38.06,14632.0,48.74,0,0.0
+219709,Private Doctoral/Master's,Private Nonprofit,TN,7137,86.94,71.24,70.13,-1.11,26.9,32648.0,21.82,0,0.0
+139144,Private Doctoral/Master's,Private Nonprofit,GA,2245,83.51,71.23,70.13,-1.1,33.45,21964.0,32.43,0,0.0
+156286,Private Doctoral/Master's,Private Nonprofit,KY,2161,75.12,71.1,70.13,-0.97,37.86,17991.0,39.52,0,0.0
+206622,Private Doctoral/Master's,Private Nonprofit,OH,4207,77.47,71.06,70.13,-0.93,17.55,31905.0,22.27,119550,2.71
+107044,Private Doctoral/Master's,Private Nonprofit,AR,3382,86.4,71.0,70.13,-0.87,26.31,19786.0,35.88,0,0.0
+212601,Private Doctoral/Master's,Private Nonprofit,PA,2365,76.17,70.93,70.13,-0.8,26.26,24443.0,29.02,0,0.0
+188429,Private Doctoral/Master's,Private Nonprofit,NY,5276,82.86,70.91,70.13,-0.78,36.26,26646.0,26.61,176354,3.18
+219976,Private Doctoral/Master's,Private Nonprofit,TN,2997,83.57,70.89,70.13,-0.76,29.2,23178.0,30.59,0,0.0
+153269,Private Doctoral/Master's,Private Nonprofit,IA,2543,84.09,70.73,70.13,-0.6,27.97,29415.0,24.05,114582,1.58
+236595,Private Doctoral/Master's,Private Nonprofit,WA,4062,84.22,70.72,70.13,-0.59,31.37,34324.0,20.6,167960,2.28
+184694,Private Doctoral/Master's,Private Nonprofit,NJ,1990,78.21,70.54,70.13,-0.41,42.5,24803.0,28.44,0,0.0
+140951,Private Doctoral/Master's,Private Nonprofit,GA,15243,86.33,70.13,70.13,0.0,23.03,50165.0,13.98,0,0.0
+154235,Private Doctoral/Master's,Private Nonprofit,IA,1916,75.77,69.62,70.13,0.51,36.57,23689.0,29.39,0,0.0
+210739,Private Doctoral/Master's,Private Nonprofit,PA,2128,83.03,69.52,70.13,0.61,30.89,29183.0,23.82,0,0.0
+137847,Private Doctoral/Master's,Private Nonprofit,FL,10572,85.45,69.42,70.13,0.71,19.07,40584.0,17.11,91111,2.38
+110413,Private Doctoral/Master's,Private Nonprofit,CA,2296,78.78,69.35,70.13,0.78,38.44,26445.0,26.22,0,0.0
+195164,Private Doctoral/Master's,Private Nonprofit,NY,2012,85.89,69.11,70.13,1.02,25.66,27673.0,24.97,0,0.0
+166850,Private Doctoral/Master's,Private Nonprofit,MA,3916,79.27,69.1,70.13,1.03,21.06,39219.0,17.62,0,0.0
+238458,Private Doctoral/Master's,Private Nonprofit,WI,2523,78.25,69.07,70.13,1.06,29.02,24205.0,28.54,0,0.0
+126669,Private Doctoral/Master's,Private Nonprofit,CO,5549,83.74,69.05,70.13,1.08,37.84,28605.0,24.14,0,0.0
+195809,Private Doctoral/Master's,Private Nonprofit,NY,9477,78.7,68.72,70.13,1.41,26.09,24508.0,28.04,0,0.0
+193292,Private Doctoral/Master's,Private Nonprofit,NY,3162,85.17,68.57,70.13,1.56,37.87,26735.0,25.65,0,0.0
+208822,Private Doctoral/Master's,Private Nonprofit,OR,2699,83.44,68.55,70.13,1.58,26.06,31648.0,21.66,0,0.0
+110097,Private Doctoral/Master's,Private Nonprofit,CA,3474,83.9,68.49,70.13,1.64,33.27,32530.0,21.05,0,0.0
+201195,Private Doctoral/Master's,Private Nonprofit,OH,2842,83.84,68.48,70.13,1.65,34.31,27222.0,25.16,0,0.0
+195544,Private Doctoral/Master's,Private Nonprofit,NY,3144,80.7,68.33,70.13,1.8,40.03,18853.0,36.24,0,0.0
+213826,Private Doctoral/Master's,Private Nonprofit,PA,1784,79.81,68.33,70.13,1.8,38.52,21059.0,32.45,0,0.0
+151801,Private Doctoral/Master's,Private Nonprofit,IN,1974,82.9,68.31,70.13,1.82,38.02,22440.0,30.44,0,0.0
+152600,Private Doctoral/Master's,Private Nonprofit,IN,2083,75.4,67.96,70.13,2.17,33.65,21657.0,31.38,125682,1.67
+134079,Private Doctoral/Master's,Private Nonprofit,FL,2656,80.0,67.84,70.13,2.29,35.94,26211.0,25.88,0,0.0
+192703,Private Doctoral/Master's,Private Nonprofit,NY,2744,75.98,67.8,70.13,2.33,39.47,25074.0,27.04,145162,3.67
+133553,Private Doctoral/Master's,Private Nonprofit,FL,7860,88.06,67.57,70.13,2.56,17.75,40539.0,16.67,0,0.0
+217518,Private Doctoral/Master's,Private Nonprofit,RI,3946,81.09,67.42,70.13,2.71,20.63,37645.0,17.91,0,0.0
+238616,Private Doctoral/Master's,Private Nonprofit,WI,2197,78.1,67.36,70.13,2.77,34.15,29239.0,23.04,0,0.0
+192323,Private Doctoral/Master's,Private Nonprofit,NY,2439,83.55,67.28,70.13,2.85,35.51,23835.0,28.23,0,0.0
+175005,Private Doctoral/Master's,Private Nonprofit,MN,2473,80.34,67.27,70.13,2.86,45.84,19090.0,35.24,0,0.0
+227863,Private Doctoral/Master's,Private Nonprofit,TX,3220,77.7,67.26,70.13,2.87,48.71,15446.0,43.55,0,0.0
+212984,Private Doctoral/Master's,Private Nonprofit,PA,2464,77.73,67.15,70.13,2.98,45.74,12882.0,52.13,0,0.0
+164173,Private Doctoral/Master's,Private Nonprofit,MD,3102,78.79,67.05,70.13,3.08,36.32,24904.0,26.92,0,0.0
+196592,Private Doctoral/Master's,Private Nonprofit,NY,4040,88.83,67.03,70.13,3.1,32.57,28433.0,23.57,0,0.0
+237066,Private Doctoral/Master's,Private Nonprofit,WA,1858,77.6,66.91,70.13,3.22,35.78,23009.0,29.08,0,0.0
+216852,Private Doctoral/Master's,Private Nonprofit,PA,2951,78.36,66.85,70.13,3.28,44.45,26151.0,25.56,104439,6.56
+123554,Private Doctoral/Master's,Private Nonprofit,CA,1947,85.37,66.6,70.13,3.53,31.32,32200.0,20.68,0,0.0
+122612,Private Doctoral/Master's,Private Nonprofit,CA,5287,83.69,66.23,70.13,3.9,32.57,30496.0,21.72,300173,2.11
+238476,Private Doctoral/Master's,Private Nonprofit,WI,2660,73.39,65.84,70.13,4.29,31.36,26444.0,24.9,0,0.0
+191649,Private Doctoral/Master's,Private Nonprofit,NY,6488,83.62,65.67,70.13,4.46,30.22,30647.0,21.43,684551,3.68
+200217,Private Doctoral/Master's,Private Nonprofit,ND,2416,83.54,65.66,70.13,4.47,25.17,23020.0,28.52,0,0.0
+204185,Private Doctoral/Master's,Private Nonprofit,OH,1995,76.68,65.05,70.13,5.08,34.35,23956.0,27.15,0,0.0
+151786,Private Doctoral/Master's,Private Nonprofit,IN,2266,75.88,65.01,70.13,5.12,35.45,23459.0,27.71,0,0.0
+121691,Private Doctoral/Master's,Private Nonprofit,CA,2049,84.02,64.53,70.13,5.6,40.34,30924.0,20.87,0,0.0
+232265,Private Doctoral/Master's,Private Nonprofit,VA,3727,85.34,64.25,70.13,5.88,43.32,26214.0,24.51,266882,3.83
+236230,Private Doctoral/Master's,Private Nonprofit,WA,2401,81.94,64.09,70.13,6.04,41.13,20652.0,31.03,0,0.0
+215655,Private Doctoral/Master's,Private Nonprofit,PA,2896,83.2,64.02,70.13,6.11,23.84,21445.0,29.85,0,0.0
+232557,Private Doctoral/Master's,Private Nonprofit,VA,50012,80.13,63.9,70.13,6.23,45.83,29235.0,21.86,0,0.0
+168254,Private Doctoral/Master's,Private Nonprofit,MA,2603,73.97,63.68,70.13,6.45,31.12,27077.0,23.52,74162,3.49
+144962,Private Doctoral/Master's,Private Nonprofit,IL,3006,79.9,63.62,70.13,6.51,44.01,23165.0,27.46,0,0.0
+129941,Private Doctoral/Master's,Private Nonprofit,CT,4841,76.48,63.61,70.13,6.52,35.86,32994.0,19.28,98911,4.83
+176053,Private Doctoral/Master's,Private Nonprofit,MS,2518,77.76,63.6,70.13,6.53,32.66,21034.0,30.24,0,0.0
+193973,Private Doctoral/Master's,Private Nonprofit,NY,2653,80.38,63.36,70.13,6.77,29.61,17246.0,36.74,0,0.0
+239318,Private Doctoral/Master's,Private Nonprofit,WI,2654,83.78,63.34,70.13,6.79,28.95,27027.0,23.44,0,0.0
+168227,Private Doctoral/Master's,Private Nonprofit,MA,3747,83.76,63.07,70.13,7.06,29.33,30134.0,20.93,0,0.0
+233541,Private Doctoral/Master's,Private Nonprofit,VA,2116,81.74,62.82,70.13,7.31,19.35,31149.0,20.17,0,0.0
+207324,Private Doctoral/Master's,Private Nonprofit,OK,1885,72.52,62.63,70.13,7.5,33.46,23169.0,27.03,0,0.0
+186283,Private Doctoral/Master's,Private Nonprofit,NJ,3106,78.36,62.34,70.13,7.79,40.06,24780.0,25.16,101521,3.88
+202763,Private Doctoral/Master's,Private Nonprofit,OH,2223,73.74,62.24,70.13,7.89,16.08,26406.0,23.57,0,0.0
+217059,Private Doctoral/Master's,Private Nonprofit,PA,3265,78.21,62.1,70.13,8.03,34.61,21886.0,28.37,0,0.0
+220613,Private Doctoral/Master's,Private Nonprofit,TN,2617,82.27,62.01,70.13,8.12,33.35,21034.0,29.48,0,0.0
+178059,Private Doctoral/Master's,Private Nonprofit,MO,5658,84.67,61.86,70.13,8.27,41.36,20199.0,30.63,0,0.0
+147660,Private Doctoral/Master's,Private Nonprofit,IL,2428,77.13,61.58,70.13,8.55,32.76,22836.0,26.97,0,0.0
+163462,Private Doctoral/Master's,Private Nonprofit,MD,1768,70.77,61.33,70.13,8.8,35.3,19294.0,31.79,0,0.0
+159656,Private Doctoral/Master's,Private Nonprofit,LA,2812,80.06,61.27,70.13,8.86,42.53,21888.0,27.99,77683,2.67
+117140,Private Doctoral/Master's,Private Nonprofit,CA,3050,64.45,61.21,70.13,8.92,56.33,20523.0,29.83,0,0.0
+213987,Private Doctoral/Master's,Private Nonprofit,PA,2191,79.79,61.04,70.13,9.09,35.4,26486.0,23.05,0,0.0
+230995,Private Doctoral/Master's,Private Nonprofit,VT,2428,79.26,61.04,70.13,9.09,27.69,26676.0,22.88,0,0.0
+148496,Private Doctoral/Master's,Private Nonprofit,IL,2561,77.93,60.77,70.13,9.36,59.52,14013.0,43.37,0,0.0
+204936,Private Doctoral/Master's,Private Nonprofit,OH,2157,79.92,60.67,70.13,9.46,37.31,20189.0,30.05,0,0.0
+230852,Private Doctoral/Master's,Private Nonprofit,VT,2752,81.7,60.58,70.13,9.55,30.49,39617.0,15.29,0,0.0
+143118,Private Doctoral/Master's,Private Nonprofit,IL,3974,77.06,60.52,70.13,9.61,52.81,19385.0,31.22,0,0.0
+137546,Private Doctoral/Master's,Private Nonprofit,FL,2297,78.18,60.45,70.13,9.68,44.2,22521.0,26.84,0,0.0
+213367,Private Doctoral/Master's,Private Nonprofit,PA,1953,73.9,60.18,70.13,9.95,48.41,19758.0,30.46,84954,2.53
+487524,Private Doctoral/Master's,Private Nonprofit,ME,2618,75.35,60.14,70.13,9.99,44.48,22146.0,27.16,0,0.0
+449339,Private Doctoral/Master's,Private For-Profit,WV,40074,97.14,60.12,70.13,10.01,29.07,11116.0,54.08,0,0.0
+110361,Private Doctoral/Master's,Private Nonprofit,CA,8179,74.36,59.92,70.13,10.21,47.57,24138.0,24.82,0,0.0
+224226,Private Doctoral/Master's,Private Nonprofit,TX,2403,64.37,59.72,70.13,10.41,29.05,25954.0,23.01,0,0.0
+147828,Private Doctoral/Master's,Private Nonprofit,IL,2603,70.83,59.57,70.13,10.56,41.72,19978.0,29.82,0,0.0
+191931,Private Doctoral/Master's,Private Nonprofit,NY,2951,76.93,59.28,70.13,10.85,31.9,26250.0,22.58,0,0.0
+216931,Private Doctoral/Master's,Private Nonprofit,PA,1985,71.57,59.21,70.13,10.92,37.33,25799.0,22.95,0,0.0
+194091,Private Doctoral/Master's,Private Nonprofit,NY,3440,77.99,58.72,70.13,11.41,47.23,22613.0,25.97,152870,3.23
+168005,Private Doctoral/Master's,Private Nonprofit,MA,4268,75.43,58.54,70.13,11.59,36.08,40008.0,14.63,167342,2.91
+198136,Private Doctoral/Master's,Private Nonprofit,NC,2680,76.16,58.5,70.13,11.63,42.35,25057.0,23.35,0,0.0
+212133,Private Doctoral/Master's,Private Nonprofit,PA,2404,65.47,58.36,70.13,11.77,47.6,27498.0,21.22,0,0.0
+385619,Private Doctoral/Master's,Private Nonprofit,FL,2789,73.65,58.28,70.13,11.85,69.09,29825.0,19.54,0,0.0
+228149,Private Doctoral/Master's,Private Nonprofit,TX,1951,73.0,58.27,70.13,11.86,45.53,17775.0,32.78,0,0.0
+211088,Private Doctoral/Master's,Private Nonprofit,PA,1948,78.8,58.03,70.13,12.1,39.75,25397.0,22.85,0,0.0
+179894,Private Doctoral/Master's,Private Nonprofit,MO,2304,68.66,57.91,70.13,12.22,30.15,26955.0,21.48,0,0.0
+151263,Private Doctoral/Master's,Private Nonprofit,IN,3005,71.04,57.41,70.13,12.72,38.3,19513.0,29.42,0,0.0
+132657,Private Doctoral/Master's,Private Nonprofit,FL,2859,76.6,57.38,70.13,12.75,27.02,43806.0,13.1,0,0.0
+227845,Private Doctoral/Master's,Private Nonprofit,TX,2493,79.67,57.27,70.13,12.86,48.54,26034.0,22.0,0,0.0
+176479,Private Doctoral/Master's,Private Nonprofit,MS,2201,77.94,57.22,70.13,12.91,38.11,13507.0,42.36,0,0.0
+201104,Private Doctoral/Master's,Private Nonprofit,OH,2199,76.52,57.17,70.13,12.96,30.94,23678.0,24.14,0,0.0
+146612,Private Doctoral/Master's,Private Nonprofit,IL,4015,79.15,56.95,70.13,13.18,46.13,17318.0,32.88,0,0.0
+129525,Private Doctoral/Master's,Private Nonprofit,CT,4146,82.9,56.77,70.13,13.36,36.42,28928.0,19.62,110722,2.02
+221661,Private Doctoral/Master's,Private Nonprofit,TN,2773,82.81,56.44,70.13,13.69,32.37,25979.0,21.73,0,0.0
+177968,Private Doctoral/Master's,Private Nonprofit,MO,4624,65.63,55.64,70.13,14.49,37.16,21443.0,25.95,0,0.0
+194310,Private Doctoral/Master's,Private Nonprofit,NY,7665,75.49,55.64,70.13,14.49,32.81,30721.0,18.11,223630,2.76
+123651,Private Doctoral/Master's,Private Nonprofit,CA,1933,70.06,55.09,70.13,15.04,48.19,23231.0,23.71,0,0.0
+127918,Private Doctoral/Master's,Private Nonprofit,CO,2627,71.43,55.0,70.13,15.13,41.5,18133.0,30.33,0,0.0
+173045,Private Doctoral/Master's,Private Nonprofit,MN,2494,72.33,54.8,70.13,15.33,61.91,23390.0,23.43,0,0.0
+148627,Private Doctoral/Master's,Private Nonprofit,IL,3096,75.73,54.79,70.13,15.34,65.91,10171.0,53.87,0,0.0
+232706,Private Doctoral/Master's,Private Nonprofit,VA,1810,72.59,54.76,70.13,15.37,24.85,28521.0,19.2,0,0.0
+222178,Private Doctoral/Master's,Private Nonprofit,TX,3195,80.51,54.7,70.13,15.43,27.28,27943.0,19.58,164996,5.07
+160904,Private Doctoral/Master's,Private Nonprofit,LA,2628,71.68,54.66,70.13,15.47,59.56,19722.0,27.72,0,0.0
+102377,Private Doctoral/Master's,Private Nonprofit,AL,2630,80.68,54.56,70.13,15.57,62.02,40141.0,13.59,111935,4.01
+186432,Private Doctoral/Master's,Private Nonprofit,NJ,2135,71.78,54.55,70.13,15.58,59.43,8127.0,67.12,0,0.0
+207582,Private Doctoral/Master's,Private Nonprofit,OK,3487,80.49,54.55,70.13,15.58,35.24,29244.0,18.65,0,0.0
+215442,Private Doctoral/Master's,Private Nonprofit,PA,2331,73.94,54.46,70.13,15.67,43.39,26028.0,20.92,0,0.0
+104717,Private Doctoral/Master's,Private Nonprofit,AZ,73371,72.05,54.19,70.13,15.94,51.68,21509.0,25.19,0,0.0
+197045,Private Doctoral/Master's,Private Nonprofit,NY,2278,70.71,53.8,70.13,16.33,37.16,24195.0,22.24,0,0.0
+218441,Private Doctoral/Master's,Private Nonprofit,SC,1819,72.49,53.5,70.13,16.63,40.59,22235.0,24.06,0,0.0
+184603,Private Doctoral/Master's,Private Nonprofit,NJ,2627,76.98,53.46,70.13,16.67,22.64,17923.0,29.83,0,0.0
+173665,Private Doctoral/Master's,Private Nonprofit,MN,1776,78.23,53.38,70.13,16.75,45.68,22756.0,23.46,0,0.0
+136330,Private Doctoral/Master's,Private Nonprofit,FL,2603,67.96,53.24,70.13,16.89,28.23,28724.0,18.54,0,0.0
+169479,Private Doctoral/Master's,Private Nonprofit,MI,3134,82.05,53.1,70.13,17.03,38.32,17623.0,30.13,0,0.0
+225627,Private Doctoral/Master's,Private Nonprofit,TX,4440,71.29,52.94,70.13,17.19,51.7,17483.0,30.28,0,0.0
+147679,Private Doctoral/Master's,Private Nonprofit,IL,1818,61.66,52.43,70.13,17.7,50.36,15949.0,32.87,0,0.0
+231651,Private Doctoral/Master's,Private Nonprofit,VA,4729,74.58,51.77,70.13,18.36,56.73,18135.0,28.55,0,0.0
+210775,Private Doctoral/Master's,Private Nonprofit,PA,2152,71.98,51.38,70.13,18.75,38.37,27122.0,18.94,0,0.0
+177065,Private Doctoral/Master's,Private Nonprofit,MO,4950,75.09,50.76,70.13,19.37,49.8,25982.0,19.54,0,0.0
+433387,Private Doctoral/Master's,Private Nonprofit,UT,155088,64.58,50.37,70.13,19.76,46.99,12748.0,39.51,0,0.0
+173328,Private Doctoral/Master's,Private Nonprofit,MN,3018,67.39,50.14,70.13,19.99,42.67,16222.0,30.91,0,0.0
+165529,Private Doctoral/Master's,Private Nonprofit,MA,1780,66.16,50.09,70.13,20.04,36.95,30155.0,16.61,0,0.0
+156541,Private Doctoral/Master's,Private Nonprofit,KY,6941,74.3,50.07,70.13,20.06,60.1,13885.0,36.06,0,0.0
+217688,Private Doctoral/Master's,Private Nonprofit,SC,2893,63.14,49.83,70.13,20.3,40.66,20661.0,24.12,0,0.0
+217235,Private Doctoral/Master's,Private Nonprofit,RI,3868,81.99,49.36,70.13,20.77,37.62,29952.0,16.48,0,0.0
+134945,Private Doctoral/Master's,Private Nonprofit,FL,2930,74.67,48.91,70.13,21.22,34.45,28424.0,17.21,0,0.0
+225399,Private Doctoral/Master's,Private Nonprofit,TX,2886,69.33,47.91,70.13,22.22,62.92,19294.0,24.83,0,0.0
+184612,Private Doctoral/Master's,Private Nonprofit,NJ,1774,75.71,47.51,70.13,22.62,53.26,10378.0,45.78,0,0.0
+198561,Private Doctoral/Master's,Private Nonprofit,NC,1856,55.33,47.51,70.13,22.62,39.98,21150.0,22.46,0,0.0
+144281,Private Doctoral/Master's,Private Nonprofit,IL,5368,66.03,47.29,70.13,22.84,50.77,36529.0,12.95,0,0.0
+226471,Private Doctoral/Master's,Private Nonprofit,TX,2759,62.42,46.77,70.13,23.36,46.16,29143.0,16.05,0,0.0
+237312,Private Doctoral/Master's,Private Nonprofit,WV,2259,74.79,46.72,70.13,23.41,33.65,23793.0,19.64,0,0.0
+168847,Private Doctoral/Master's,Private Nonprofit,MI,3026,66.1,46.17,70.13,23.96,45.7,10115.0,45.65,0,0.0
+242617,Private Doctoral/Master's,Private Nonprofit,PR,2569,79.55,45.98,70.13,24.15,84.81,11050.0,41.61,0,0.0
+193016,Private Doctoral/Master's,Private Nonprofit,NY,5735,75.72,45.05,70.13,25.08,51.61,15093.0,29.85,0,0.0
+219949,Private Doctoral/Master's,Private Nonprofit,TN,2104,59.47,44.52,70.13,25.61,35.37,15965.0,27.89,0,0.0
+183789,Private Doctoral/Master's,Private For-Profit,NJ,1778,54.55,43.68,70.13,26.45,68.33,16902.0,25.84,0,0.0
+154518,Private Doctoral/Master's,Private Nonprofit,IA,1827,44.14,43.37,70.13,26.76,44.87,24003.0,18.07,0,0.0
+199962,Private Doctoral/Master's,Private Nonprofit,NC,2668,70.48,43.31,70.13,26.82,47.62,21511.0,20.13,0,0.0
+137564,Private Doctoral/Master's,Private Nonprofit,FL,4813,69.89,43.29,70.13,26.84,23.04,34297.0,12.62,0,0.0
+241410,Private Doctoral/Master's,Private Nonprofit,PR,3874,83.12,43.04,70.13,27.09,82.69,10578.0,40.69,0,0.0
+119605,Private Doctoral/Master's,Private Nonprofit,CA,10794,52.63,42.86,70.13,27.27,34.49,24008.0,17.85,0,0.0
+141644,Private Doctoral/Master's,Private Nonprofit,HI,2392,56.45,42.8,70.13,27.33,25.22,34758.0,12.31,0,0.0
+145619,Private Doctoral/Master's,Private Nonprofit,IL,1942,66.01,42.73,70.13,27.4,45.39,18910.0,22.6,0,0.0
+243443,Private Doctoral/Master's,Private Nonprofit,PR,4442,79.07,42.52,70.13,27.61,78.28,11772.0,36.12,0,0.0
+137032,Private Doctoral/Master's,Private Nonprofit,FL,6721,59.22,42.18,70.13,27.95,33.37,24658.0,17.11,0,0.0
+183026,Private Doctoral/Master's,Private Nonprofit,NH,163164,61.12,42.06,70.13,28.07,55.22,36764.0,11.44,0,0.0
+199069,Private Doctoral/Master's,Private Nonprofit,NC,1796,71.65,42.01,70.13,28.12,49.42,18927.0,22.2,0,0.0
+134237,Private Doctoral/Master's,Private For-Profit,FL,25777,53.09,41.81,70.13,28.32,36.99,37401.0,11.18,0,0.0
+206048,Private Doctoral/Master's,Private Nonprofit,OH,2051,71.58,41.74,70.13,28.39,36.28,26131.0,15.97,0,0.0
+242626,Private Doctoral/Master's,Private Nonprofit,PR,2906,80.56,40.32,70.13,29.81,85.62,9252.0,43.58,0,0.0
+242635,Private Doctoral/Master's,Private Nonprofit,PR,2220,71.3,39.95,70.13,30.18,76.04,10910.0,36.62,0,0.0
+132471,Private Doctoral/Master's,Private Nonprofit,FL,2212,63.37,38.5,70.13,31.63,39.7,22902.0,16.81,0,0.0
+488846,Private Doctoral/Master's,Private Nonprofit,CA,22688,,36.26,70.13,33.87,0.0,,,0,0.0
+178721,Private Doctoral/Master's,Private Nonprofit,MO,4555,57.62,35.73,70.13,34.4,46.84,19119.0,18.69,0,0.0
+148487,Private Doctoral/Master's,Private Nonprofit,IL,2849,61.62,34.03,70.13,36.1,56.03,21512.0,15.82,86535,2.23
+156365,Private Doctoral/Master's,Private Nonprofit,KY,2840,64.5,33.99,70.13,36.14,20.62,17734.0,19.17,0,0.0
+130183,Private Doctoral/Master's,Private For-Profit,CT,13603,33.41,33.56,70.13,36.57,67.34,20694.0,16.22,0,0.0
+242653,Private Doctoral/Master's,Private Nonprofit,PR,2607,76.43,33.49,70.13,36.64,69.46,10081.0,33.22,0,0.0
+108232,Private Doctoral/Master's,Private For-Profit,CA,3587,75.43,33.41,70.13,36.72,47.39,41747.0,8.0,0,0.0
+147536,Private Doctoral/Master's,Private Nonprofit,IL,4406,50.42,32.12,70.13,38.01,58.56,10364.0,30.99,0,0.0
+243601,Private Doctoral/Master's,Private Nonprofit,PR,7868,75.14,31.52,70.13,38.61,85.53,7531.0,41.85,0,0.0
+154493,Private Doctoral/Master's,Private Nonprofit,IA,1994,67.74,30.88,70.13,39.25,29.34,21119.0,14.62,0,0.0
+426314,Private Doctoral/Master's,Private Nonprofit,FL,9139,60.29,30.61,70.13,39.52,28.09,19741.0,15.51,0,0.0
+450933,Private Doctoral/Master's,Private For-Profit,AL,12176,70.99,30.42,70.13,39.71,32.14,15834.0,19.21,0,0.0
+243346,Private Doctoral/Master's,Private Nonprofit,PR,4468,75.05,30.12,70.13,40.01,99.19,7362.0,40.91,0,0.0
+241739,Private Doctoral/Master's,Private Nonprofit,PR,4540,68.58,29.72,70.13,40.41,77.91,6826.0,43.54,0,0.0
+180814,Private Doctoral/Master's,Private Nonprofit,NE,10220,57.93,28.57,70.13,41.56,32.48,11743.0,24.33,75611,10.22
+243577,Private Doctoral/Master's,Private Nonprofit,PR,3594,78.32,28.34,70.13,41.79,68.72,13797.0,20.54,0,0.0
+137476,Private Doctoral/Master's,Private Nonprofit,FL,2214,56.56,28.2,70.13,41.93,29.91,26153.0,10.78,0,0.0
+488679,Private Doctoral/Master's,Private Nonprofit,IN,6656,,27.79,70.13,42.34,55.06,17069.0,16.28,0,0.0
+131113,Private Doctoral/Master's,Private Nonprofit,DE,7906,61.22,24.84,70.13,45.29,28.7,20210.0,12.29,0,0.0
+484613,Private Doctoral/Master's,Private For-Profit,AZ,85991,40.8,20.72,70.13,49.41,58.14,13916.0,14.89,0,0.0
+202806,Private Doctoral/Master's,Private Nonprofit,OH,5562,35.9,20.66,70.13,49.47,45.05,28451.0,7.26,0,0.0
+161572,Private Doctoral/Master's,Private Nonprofit,ME,6483,36.11,20.18,70.13,49.95,66.19,20750.0,9.73,0,0.0
+229780,Private Doctoral/Master's,Private Nonprofit,TX,2041,44.53,19.72,70.13,50.41,50.22,23421.0,8.42,0,0.0
+126827,Private Doctoral/Master's,Private For-Profit,CO,28086,50.56,19.32,70.13,50.81,61.43,17860.0,10.82,0,0.0
+413413,Private Doctoral/Master's,Private For-Profit,MN,18364,41.67,18.18,70.13,51.95,43.09,18458.0,9.85,0,0.0
+445027,Private Doctoral/Master's,Private For-Profit,AZ,7111,35.96,9.8,70.13,60.33,74.31,16125.0,6.08,0,0.0
+475121,Private Doctoral/Master's,Private For-Profit,GA,6433,33.95,8.55,70.13,61.58,83.9,26966.0,3.17,0,0.0
+453163,Private Doctoral/Master's,Private For-Profit,NC,2671,,0.0,70.13,70.13,86.48,18695.0,0.0,0,0.0
+445267,Private Doctoral/Master's,Private Nonprofit,MO,2092,52.94,0.0,70.13,70.13,39.37,16532.0,0.0,0,0.0
+460349,Private Doctoral/Master's,Private Nonprofit,RI,2202,52.17,0.0,70.13,70.13,39.61,22071.0,0.0,0,0.0
+164580,Private Specialized/Other,Private Nonprofit,MA,2728,94.57,91.5,61.34,-30.16,17.97,34096.0,26.84,256722,7.52
+194578,Private Specialized/Other,Private Nonprofit,NY,3910,88.26,74.28,61.34,-12.94,22.84,48876.0,15.2,0,0.0
+152318,Private Specialized/Other,Private Nonprofit,IN,2309,91.67,74.19,61.34,-12.85,14.38,43360.0,17.11,0,0.0
+446604,Private Specialized/Other,Private Nonprofit,NY,2957,93.99,71.43,61.34,-10.09,88.67,5694.0,125.45,0,0.0
+143048,Private Specialized/Other,Private Nonprofit,IL,2805,83.83,67.86,61.34,-6.52,23.49,53331.0,12.72,0,0.0
+171492,Private Specialized/Other,Private Nonprofit,MI,1974,78.62,64.39,61.34,-3.05,31.88,25908.0,24.85,0,0.0
+166656,Private Specialized/Other,Private Nonprofit,MA,3451,73.96,61.34,61.34,0.0,34.77,43891.0,13.98,98815,5.23
+490133,Private Specialized/Other,Private For-Profit,CA,2363,71.64,61.24,61.34,0.1,6.52,30505.0,20.08,0,0.0
+458229,Private Specialized/Other,Private For-Profit,CA,2671,88.89,55.56,61.34,5.78,52.83,47072.0,11.8,0,0.0
+446561,Private Specialized/Other,Private For-Profit,CA,2643,83.56,50.75,61.34,10.59,50.96,25124.0,20.2,0,0.0
+197018,Private Specialized/Other,Private Nonprofit,NY,2241,90.85,50.45,61.34,10.89,87.81,9053.0,55.73,0,0.0
+443766,Private Specialized/Other,Private For-Profit,TN,1784,100.0,50.0,61.34,11.34,88.96,,,0,0.0
+475732,Private Specialized/Other,Private For-Profit,GA,1940,40.0,50.0,61.34,11.34,57.78,38666.0,12.93,0,0.0
+156471,Private Specialized/Other,Private For-Profit,KY,4801,79.59,44.04,61.34,17.3,25.84,4058.0,108.53,0,0.0
+466930,Private Specialized/Other,Private For-Profit,TX,2270,60.87,40.0,61.34,21.34,61.5,39545.0,10.12,0,0.0
+436429,Private Specialized/Other,Private For-Profit,CA,5472,51.18,36.63,61.34,24.71,68.02,48481.0,7.56,0,0.0
+454227,Private Specialized/Other,Private For-Profit,IL,14027,72.73,35.0,61.34,26.34,42.82,38263.0,9.15,0,0.0
+458919,Private Specialized/Other,Private For-Profit,GA,4299,75.0,33.33,61.34,28.01,86.25,17159.0,19.42,0,0.0
+458964,Private Specialized/Other,Private For-Profit,SC,1868,100.0,33.33,61.34,28.01,85.81,22593.0,14.75,0,0.0
+458210,Private Specialized/Other,Private For-Profit,CA,3192,100.0,25.0,61.34,36.34,44.71,36240.0,6.9,0,0.0
+444787,Private Specialized/Other,Private For-Profit,UT,5986,50.0,20.93,61.34,40.41,48.64,35059.0,5.97,0,0.0
+483595,Private Specialized/Other,Private Nonprofit,FL,4763,70.22,13.33,61.34,48.01,69.94,19736.0,6.75,0,0.0
+459994,Private Specialized/Other,Private For-Profit,DC,9376,60.0,10.0,61.34,51.34,51.56,23175.0,4.31,0,0.0
+443331,Private Specialized/Other,Private For-Profit,TX,2673,100.0,0.0,61.34,61.34,58.95,52439.0,0.0,0,0.0
+458973,Private Specialized/Other,Private For-Profit,TX,2293,100.0,0.0,61.34,61.34,83.83,,,0,0.0
+164155,Public Baccalaureate,Public,MD,4474,97.32,88.23,50.49,-37.74,0.0,,,260681,3.61
+197036,Public Baccalaureate,Public,NY,4408,94.63,86.17,50.49,-35.68,0.0,,,161568,2.31
+128328,Public Baccalaureate,Public,CO,4114,96.55,83.75,50.49,-33.26,,,,0,0.0
+484473,Public Baccalaureate,Public,FL,4627,94.82,82.64,50.49,-32.15,24.44,4336.0,190.59,0,0.0
+232681,Public Baccalaureate,Public,VA,3566,84.4,64.53,50.49,-14.04,24.02,23821.0,27.09,0,0.0
+196219,Public Baccalaureate,Public,NY,3197,80.31,61.09,50.49,-10.6,39.51,19338.0,31.59,0,0.0
+183062,Public Baccalaureate,Public,NH,2699,78.68,56.17,50.49,-5.68,29.64,17940.0,31.31,0,0.0
+215284,Public Baccalaureate,Public,PA,1808,75.11,55.46,50.49,-4.97,37.01,16375.0,33.87,0,0.0
+199111,Public Baccalaureate,Public,NC,2910,72.09,51.53,50.49,-1.04,37.5,14999.0,34.36,0,0.0
+243115,Public Baccalaureate,Public,PR,2669,76.12,51.52,50.49,-1.03,84.91,13088.0,39.36,0,0.0
+243212,Public Baccalaureate,Public,PR,2278,73.04,50.49,50.49,0.0,87.53,10710.0,47.14,0,0.0
+218229,Public Baccalaureate,Public,SC,3397,69.61,50.16,50.49,0.33,44.68,16659.0,30.11,0,0.0
+243179,Public Baccalaureate,Public,PR,2529,81.33,49.72,50.49,0.77,86.26,12577.0,39.53,0,0.0
+196042,Public Baccalaureate,Public,NY,9552,81.57,48.52,50.49,1.97,40.61,6146.0,78.95,0,0.0
+141981,Public Baccalaureate,Public,HI,2519,77.95,48.44,50.49,2.05,39.34,8144.0,59.48,0,0.0
+198507,Public Baccalaureate,Public,NC,1975,76.88,46.19,50.49,4.3,56.96,8048.0,57.39,0,0.0
+209506,Public Baccalaureate,Public,OR,2892,68.98,45.65,50.49,4.84,19.88,17499.0,26.09,0,0.0
+196033,Public Baccalaureate,Public,NY,1904,68.71,44.66,50.49,5.83,43.71,19526.0,22.87,0,0.0
+243106,Public Baccalaureate,Public,PR,1883,69.05,44.43,50.49,6.06,83.95,7564.0,58.74,0,0.0
+218742,Public Baccalaureate,Public,SC,4038,69.85,43.18,50.49,7.31,51.95,15680.0,27.54,0,0.0
+243151,Public Baccalaureate,Public,PR,2069,75.93,42.14,50.49,8.35,78.88,10880.0,38.73,0,0.0
+231165,Public Baccalaureate,Public,VT,3590,67.83,41.44,50.49,9.05,40.21,22358.0,18.53,0,0.0
+138558,Public Baccalaureate,Public,GA,3208,69.17,39.93,50.49,10.56,38.19,6874.0,58.09,0,0.0
+243142,Public Baccalaureate,Public,PR,2404,71.48,39.51,50.49,10.98,77.25,12472.0,31.68,0,0.0
+161341,Public Baccalaureate,Public,ME,1913,58.42,39.41,50.49,11.08,29.42,10972.0,35.92,0,0.0
+106412,Public Baccalaureate,Public,AR,1807,64.16,39.38,50.49,11.11,73.86,11528.0,34.16,0,0.0
+142328,Public Baccalaureate,Public,ID,2385,61.05,39.01,50.49,11.48,27.23,13632.0,28.62,0,0.0
+218654,Public Baccalaureate,Public,SC,2052,61.26,38.72,50.49,11.77,45.19,20646.0,18.75,0,0.0
+196015,Public Baccalaureate,Public,NY,2741,69.49,37.07,50.49,13.42,43.77,12696.0,29.2,0,0.0
+441900,Public Baccalaureate,Public,NV,3762,78.77,36.45,50.49,14.04,25.64,14262.0,25.56,0,0.0
+127185,Public Baccalaureate,Public,CO,3079,66.13,35.7,50.49,14.79,38.77,20090.0,17.77,0,0.0
+243133,Public Baccalaureate,Public,PR,2851,77.84,35.37,50.49,15.12,88.35,9644.0,36.68,0,0.0
+207661,Public Baccalaureate,Public,OK,2657,69.65,30.27,50.49,20.22,44.43,18042.0,16.78,0,0.0
+139463,Public Baccalaureate,Public,GA,4553,70.9,29.43,50.49,21.06,53.87,2353.0,125.07,0,0.0
+159382,Public Baccalaureate,Public,LA,5632,69.52,29.16,50.49,21.33,38.53,12105.0,24.09,0,0.0
+204006,Public Baccalaureate,Public,OH,2043,53.41,25.84,50.49,24.65,34.66,11513.0,22.44,0,0.0
+161217,Public Baccalaureate,Public,ME,2659,60.0,25.49,50.49,25.0,34.04,9721.0,26.22,0,0.0
+139968,Public Baccalaureate,Public,GA,2544,51.22,22.15,50.49,28.34,47.15,8779.0,25.23,0,0.0
+447689,Public Baccalaureate,Public,GA,11344,63.37,21.77,50.49,28.72,55.9,10080.0,21.6,0,0.0
+201690,Public Baccalaureate,Public,OH,2620,55.92,20.87,50.49,29.62,56.39,13307.0,15.68,0,0.0
+190646,Public Baccalaureate,Public,NY,3233,49.74,19.49,50.49,31.0,55.94,3245.0,60.06,0,0.0
+190655,Public Baccalaureate,Public,NY,13580,64.87,19.38,50.49,31.11,58.02,2818.0,68.77,0,0.0
+128780,Public Baccalaureate,Public,CT,1821,100.0,0.0,50.49,50.49,48.31,14594.0,0.0,0,0.0
+234076,Public Doctoral R1,Public,VA,17597,97.55,94.41,83.88,-10.53,19.25,18056.0,52.29,8949177,4.78
+110635,Public Doctoral R1,Public,CA,33068,96.79,93.68,83.88,-9.8,31.95,14538.0,64.44,30257109,4.65
+139755,Public Doctoral R1,Public,GA,18785,98.08,93.66,83.88,-9.78,16.8,12028.0,77.87,8548130,6.0
+170976,Public Doctoral R1,Public,MI,34177,97.47,93.19,83.88,-9.31,21.67,14362.0,64.89,0,0.0
+110662,Public Doctoral R1,Public,CA,33475,97.31,92.84,83.88,-8.96,31.91,14659.0,63.33,28370962,5.27
+134130,Public Doctoral R1,Public,FL,35629,97.71,92.11,83.88,-8.23,23.95,5969.0,154.31,13673935,3.92
+199120,Public Doctoral R1,Public,NC,20752,96.61,91.11,83.88,-7.23,21.31,11305.0,80.59,16382011,4.28
+240444,Public Doctoral R1,Public,WI,36902,96.16,89.75,83.88,-5.87,18.76,16600.0,54.07,20099238,5.32
+228778,Public Doctoral R1,Public,TX,42855,96.74,89.2,83.88,-5.32,28.64,18554.0,48.08,13625331,5.5
+139959,Public Doctoral R1,Public,GA,32137,94.04,89.07,83.88,-5.19,19.6,13636.0,65.32,7023778,3.56
+163286,Public Doctoral R1,Public,MD,30760,96.2,88.37,83.88,-4.49,21.91,14296.0,61.81,12339872,5.85
+217882,Public Doctoral R1,Public,SC,23300,93.47,87.52,83.88,-3.64,17.61,22032.0,39.72,2277340,3.62
+110653,Public Doctoral R1,Public,CA,30197,94.05,86.59,83.88,-2.71,37.03,13866.0,62.45,10003036,4.44
+204796,Public Doctoral R1,Public,OH,45638,94.23,86.59,83.88,-2.71,23.0,17269.0,50.14,15117621,4.66
+145637,Public Doctoral R1,Public,IL,36258,94.8,86.3,83.88,-2.42,25.9,13042.0,66.17,16879483,5.37
+110680,Public Doctoral R1,Public,CA,34948,94.02,85.96,83.88,-2.08,38.1,14794.0,58.1,22545997,5.22
+233921,Public Doctoral R1,Public,VA,30923,93.08,85.87,83.88,-1.99,17.43,25808.0,33.27,0,0.0
+134097,Public Doctoral R1,Public,FL,32212,96.05,85.81,83.88,-1.93,25.41,8605.0,99.72,4731973,4.47
+215293,Public Doctoral R1,Public,PA,20370,91.99,85.76,83.88,-1.88,16.46,29362.0,29.21,0,0.0
+110644,Public Doctoral R1,Public,CA,32253,92.81,85.68,83.88,-1.8,35.66,14318.0,59.84,14782049,4.32
+214777,Public Doctoral R1,Public,PA,42284,92.64,85.42,83.88,-1.54,16.33,33675.0,25.37,15326240,4.66
+236948,Public Doctoral R1,Public,WA,31942,94.73,85.25,83.88,-1.37,18.72,13663.0,62.39,0,0.0
+174066,Public Doctoral R1,Public,MN,31855,91.12,85.2,83.88,-1.32,22.14,17330.0,49.16,0,0.0
+199193,Public Doctoral R1,Public,NC,27371,94.47,84.85,83.88,-0.97,23.26,16486.0,51.47,0,0.0
+228723,Public Doctoral R1,Public,TX,59615,94.31,84.53,83.88,-0.65,22.59,21527.0,39.27,0,0.0
+243780,Public Doctoral R1,Public,IN,44503,92.7,84.03,83.88,-0.15,15.74,14851.0,56.58,0,0.0
+186380,Public Doctoral R1,Public,NJ,37751,93.02,83.88,83.88,0.0,31.16,24897.0,33.69,0,0.0
+110705,Public Doctoral R1,Public,CA,23113,93.0,83.58,83.88,0.3,31.66,16807.0,49.73,8632377,5.37
+129020,Public Doctoral R1,Public,CT,19835,92.46,83.5,83.88,0.38,28.4,24342.0,34.3,5450663,3.8
+126775,Public Doctoral R1,Public,CO,6155,92.79,82.1,83.88,1.78,17.4,32901.0,24.95,1191978,1.95
+100858,Public Doctoral R1,Public,AL,26816,94.78,82.06,83.88,1.82,14.54,25424.0,32.28,2355623,3.92
+196079,Public Doctoral R1,Public,NY,14655,89.38,81.96,83.88,1.92,30.69,20907.0,39.2,1210064,3.26
+166629,Public Doctoral R1,Public,MA,23671,91.91,81.21,83.88,2.67,23.16,22857.0,35.53,6157966,5.91
+171100,Public Doctoral R1,Public,MI,40922,90.05,80.3,83.88,3.58,23.68,21322.0,37.66,10656498,1.74
+151351,Public Doctoral R1,Public,IN,37806,91.06,80.04,83.88,3.84,19.69,16003.0,50.02,6044814,4.83
+228787,Public Doctoral R1,Public,TX,21751,89.95,79.17,83.88,4.71,32.11,15271.0,51.84,2248093,4.83
+218663,Public Doctoral R1,Public,SC,29820,92.2,78.66,83.88,5.22,22.88,22197.0,35.44,0,0.0
+130943,Public Doctoral R1,Public,DE,19071,91.96,78.28,83.88,5.6,19.59,16337.0,47.92,4060492,3.32
+137351,Public Doctoral R1,Public,FL,37207,91.28,77.91,83.88,5.97,33.21,8648.0,90.09,4496463,3.51
+132903,Public Doctoral R1,Public,FL,59146,92.35,77.85,83.88,6.03,36.82,11516.0,67.6,2636124,3.93
+133951,Public Doctoral R1,Public,FL,39508,91.85,77.62,83.88,6.26,43.29,11462.0,67.72,2171750,4.41
+196097,Public Doctoral R1,Public,NY,18101,89.81,77.11,83.88,6.77,42.65,18902.0,40.79,6724360,4.88
+183044,Public Doctoral R1,Public,NH,11261,87.27,76.84,83.88,7.04,21.18,26150.0,29.38,1942165,2.54
+153603,Public Doctoral R1,Public,IA,25367,87.57,76.73,83.88,7.15,22.61,18517.0,41.44,6049000,4.03
+178396,Public Doctoral R1,Public,MO,23929,92.68,76.57,83.88,7.31,22.75,21142.0,36.22,0,0.0
+153658,Public Doctoral R1,Public,IA,22264,90.36,75.82,83.88,8.06,20.25,22508.0,33.69,8939806,3.69
+110671,Public Doctoral R1,Public,CA,22593,87.6,75.14,83.88,8.74,48.87,12672.0,59.3,4666600,4.74
+201885,Public Doctoral R1,Public,OH,29882,85.35,75.03,83.88,8.85,22.18,24917.0,30.11,6141858,4.76
+207500,Public Doctoral R1,Public,OK,22734,90.0,74.66,83.88,9.22,29.11,15531.0,48.07,0,0.0
+221759,Public Doctoral R1,Public,TN,30418,91.9,74.47,83.88,9.41,22.13,18314.0,40.66,4990355,3.74
+126614,Public Doctoral R1,Public,CO,31939,90.15,74.26,83.88,9.62,17.05,23708.0,31.32,9456091,4.9
+110714,Public Doctoral R1,Public,CA,17940,87.95,73.72,83.88,10.16,34.31,18549.0,39.74,5200269,6.64
+100751,Public Doctoral R1,Public,AL,33227,89.49,73.66,83.88,10.22,21.47,20202.0,36.46,3216855,4.55
+196088,Public Doctoral R1,Public,NY,20112,85.21,72.83,83.88,11.05,36.66,21775.0,33.45,0,0.0
+216339,Public Doctoral R1,Public,PA,20970,82.61,72.7,83.88,11.18,38.64,23058.0,31.53,3914513,4.57
+185828,Public Doctoral R1,Public,NJ,9019,89.54,72.11,83.88,11.77,42.55,18783.0,38.39,833198,5.02
+157085,Public Doctoral R1,Public,KY,24763,86.84,71.7,83.88,12.18,25.11,18868.0,38.0,5713526,3.03
+155399,Public Doctoral R1,Public,KS,15142,85.59,71.28,83.88,12.6,24.46,18210.0,39.14,2908692,3.9
+104179,Public Doctoral R1,Public,AZ,42537,82.78,70.92,83.88,12.96,27.68,17125.0,41.41,11765647,3.79
+106397,Public Doctoral R1,Public,AR,28677,86.37,70.9,83.88,12.98,21.23,17571.0,40.35,0,0.0
+209551,Public Doctoral R1,Public,OR,20497,86.4,70.78,83.88,13.1,24.64,22547.0,31.39,3704397,4.66
+155317,Public Doctoral R1,Public,KS,21217,86.49,70.33,83.88,13.55,23.05,20004.0,35.16,4018654,3.55
+176017,Public Doctoral R1,Public,MS,21473,87.21,70.27,83.88,13.61,24.29,13752.0,51.1,1531552,4.01
+229115,Public Doctoral R1,Public,TX,32394,84.95,69.89,83.88,13.99,32.3,19890.0,35.14,2740561,4.01
+207388,Public Doctoral R1,Public,OK,21773,84.78,69.36,83.88,14.52,31.93,17058.0,40.66,2257978,3.72
+181464,Public Doctoral R1,Public,NE,19178,85.99,69.31,83.88,14.57,26.81,16214.0,42.75,4079888,2.5
+176080,Public Doctoral R1,Public,MS,18397,82.5,68.57,83.88,15.31,33.28,18781.0,36.51,1425207,4.44
+159391,Public Doctoral R1,Public,LA,30594,84.74,67.99,83.88,15.89,31.69,19286.0,35.25,0,0.0
+163268,Public Doctoral R1,Public,MD,10701,85.05,67.97,83.88,15.91,33.44,25203.0,26.97,1408147,4.34
+126818,Public Doctoral R1,Public,CO,25538,85.89,67.62,83.88,16.26,23.6,22247.0,30.4,0,0.0
+209542,Public Doctoral R1,Public,OR,30743,87.76,67.6,83.88,16.28,27.22,21504.0,31.44,4860265,3.55
+232186,Public Doctoral R1,Public,VA,27752,85.99,66.48,83.88,17.4,34.46,14697.0,45.23,2466635,3.94
+230764,Public Doctoral R1,Public,UT,27264,86.19,66.27,83.88,17.61,21.26,27314.0,24.26,9591496,4.44
+100663,Public Doctoral R1,Public,AL,11635,80.09,66.12,83.88,17.76,38.85,15630.0,42.3,7183250,4.12
+238032,Public Doctoral R1,Public,WV,17385,83.43,65.95,83.88,17.93,25.41,18020.0,36.6,2545849,3.44
+225511,Public Doctoral R1,Public,TX,38380,86.99,65.67,83.88,18.21,46.66,11439.0,57.41,3334492,4.84
+200332,Public Doctoral R1,Public,ND,9471,78.42,65.48,83.88,18.4,24.76,15636.0,41.88,1011247,4.64
+204857,Public Doctoral R1,Public,OH,19633,83.89,65.07,83.88,18.81,26.2,20666.0,31.49,1276878,3.6
+234030,Public Doctoral R1,Public,VA,20753,85.34,64.66,83.88,19.22,35.79,25037.0,25.83,4039706,4.43
+227216,Public Doctoral R1,Public,TX,34341,76.65,62.9,83.88,20.98,44.33,15358.0,40.96,1536308,4.54
+236939,Public Doctoral R1,Public,WA,21099,78.34,62.85,83.88,21.03,34.9,13462.0,46.69,4338435,3.03
+196060,Public Doctoral R1,Public,NY,12564,83.44,62.81,83.88,21.07,46.93,18266.0,34.39,0,0.0
+100706,Public Doctoral R1,Public,AL,6591,84.25,62.46,83.88,21.42,27.81,22758.0,27.45,657538,3.66
+141574,Public Doctoral R1,Public,HI,15029,80.72,61.59,83.88,22.29,31.35,11122.0,55.38,0,0.0
+145600,Public Doctoral R1,Public,IL,22170,80.21,61.48,83.88,22.4,53.14,9540.0,64.44,7070181,4.29
+230728,Public Doctoral R1,Public,UT,20272,70.84,60.43,83.88,23.45,28.42,12644.0,47.79,1938195,2.6
+182290,Public Doctoral R1,Public,NV,15599,79.66,60.35,83.88,23.53,27.52,13797.0,43.74,1691610,4.29
+157289,Public Doctoral R1,Public,KY,14727,81.49,60.08,83.88,23.8,33.77,14960.0,40.16,2812636,4.16
+172644,Public Doctoral R1,Public,MI,15587,82.65,59.73,83.88,24.15,51.39,11212.0,53.27,5095218,3.25
+180461,Public Doctoral R1,Public,MT,14451,78.52,59.26,83.88,24.62,19.15,23106.0,25.65,1627170,4.05
+161253,Public Doctoral R1,Public,ME,8496,83.36,57.27,83.88,26.61,27.04,17224.0,33.25,1153615,3.24
+176372,Public Doctoral R1,Public,MS,10075,72.09,54.22,83.88,29.66,48.93,21172.0,25.61,636177,3.11
+187985,Public Doctoral R1,Public,NM,17244,76.17,53.69,83.88,30.19,43.01,19966.0,26.89,4473238,3.65
+220862,Public Doctoral R1,Public,TN,12701,77.38,52.89,83.88,30.99,45.16,12192.0,43.38,1306518,3.7
+160658,Public Doctoral R1,Public,LA,12428,74.28,52.08,83.88,31.8,45.44,14924.0,34.9,313985,3.67
+182281,Public Doctoral R1,Public,NV,24622,79.22,51.68,83.88,32.2,44.69,11062.0,46.72,1252880,4.07
+229027,Public Doctoral R1,Public,TX,30580,79.84,51.65,83.88,32.23,49.42,9872.0,52.32,1416034,3.85
+203517,Public Doctoral R1,Public,OH,19320,80.94,51.03,83.88,32.85,33.85,20294.0,25.15,0,0.0
+139940,Public Doctoral R1,Public,GA,26623,79.86,50.99,83.88,32.89,56.54,12365.0,41.24,2445863,3.46
+228769,Public Doctoral R1,Public,TX,32294,72.94,50.85,83.88,33.03,48.43,17040.0,29.84,1657822,4.59
+228796,Public Doctoral R1,Public,TX,21005,78.94,50.77,83.88,33.11,67.15,6803.0,74.63,745231,2.44
+240453,Public Doctoral R1,Public,WI,16758,72.95,49.99,83.88,33.89,38.59,15625.0,31.99,1813597,4.47
+126562,Public Doctoral R1,Public,CO,10519,72.65,48.93,83.88,34.95,30.22,10217.0,47.89,0,0.0
+180489,Public Doctoral R1,Public,MT,7488,74.77,48.67,83.88,35.21,33.08,21302.0,22.85,1172579,3.21
+232982,Public Doctoral R1,Public,VA,17514,76.91,43.09,83.88,40.79,40.58,12913.0,33.37,1239002,3.28
+231624,Public Doctoral R2,Public,VA,7055,94.56,88.34,64.36,-23.98,14.99,18880.0,46.79,1304461,3.36
+204024,Public Doctoral R2,Public,OH,16656,90.14,81.24,64.36,-16.88,14.83,29447.0,27.59,0,0.0
+231174,Public Doctoral R2,Public,VT,11743,89.18,81.21,64.36,-16.85,16.31,20277.0,40.05,2899168,3.91
+232423,Public Doctoral R2,Public,VA,20888,91.98,79.6,64.36,-15.24,16.82,23550.0,33.8,386788,2.61
+122409,Public Doctoral R2,Public,CA,35377,90.63,78.05,64.36,-13.69,35.39,13243.0,58.94,2263185,3.36
+217484,Public Doctoral R2,Public,RI,13381,83.62,72.32,64.36,-7.96,24.97,22469.0,32.19,1595273,3.27
+196103,Public Doctoral R2,Public,NY,1839,87.02,71.95,64.36,-7.59,23.39,18375.0,39.16,408331,4.83
+199218,Public Doctoral R2,Public,NC,14922,88.16,71.63,64.36,-7.27,27.51,19570.0,36.6,389575,2.87
+110583,Public Doctoral R2,Public,CA,35924,86.8,70.33,64.36,-5.97,53.94,9426.0,74.61,536201,2.58
+171128,Public Doctoral R2,Public,MI,5955,88.82,69.95,64.36,-5.59,25.05,13446.0,52.02,929652,3.46
+184782,Public Doctoral R2,Public,NJ,15841,82.34,68.95,64.36,-4.59,37.57,23938.0,28.8,276480,2.35
+166513,Public Doctoral R2,Public,MA,11434,83.99,68.71,64.36,-4.35,34.16,17362.0,39.57,725331,3.94
+136172,Public Doctoral R2,Public,FL,13359,84.66,68.51,64.36,-4.15,34.9,11689.0,58.61,240262,4.14
+199139,Public Doctoral R2,Public,NC,24453,84.98,68.24,64.36,-3.88,38.56,15142.0,45.07,1195798,3.91
+110565,Public Doctoral R2,Public,CA,38546,82.42,67.92,64.36,-3.56,53.43,5115.0,132.79,683302,3.08
+216764,Public Doctoral R2,Public,PA,14164,83.11,67.84,64.36,-3.48,30.41,24778.0,27.38,0,0.0
+445188,Public Doctoral R2,Public,CA,8372,82.13,67.67,64.36,-3.31,61.98,11583.0,58.42,795243,4.1
+145813,Public Doctoral R2,Public,IL,19057,81.44,67.3,64.36,-2.94,37.6,17829.0,37.75,637683,1.99
+178411,Public Doctoral R2,Public,MO,5521,86.56,66.99,64.36,-2.63,26.84,15772.0,42.47,1007108,5.67
+201441,Public Doctoral R2,Public,OH,12812,81.57,66.25,64.36,-1.89,27.69,21453.0,30.88,807734,2.83
+185590,Public Doctoral R2,Public,NJ,18376,77.89,65.6,64.36,-1.24,52.55,15193.0,43.18,432065,4.38
+186399,Public Doctoral R2,Public,NJ,7709,83.82,64.88,64.36,-0.52,57.72,16013.0,40.52,0,0.0
+133669,Public Doctoral R2,Public,FL,23757,84.47,64.36,64.36,0.0,37.08,10394.0,61.92,1152952,3.84
+198464,Public Doctoral R2,Public,NC,19896,82.72,63.44,64.36,0.92,34.11,16880.0,37.58,1204168,3.36
+178420,Public Doctoral R2,Public,MO,5024,73.61,62.21,64.36,2.15,19.67,14990.0,41.5,691185,2.9
+219356,Public Doctoral R2,Public,SD,9198,83.81,62.18,64.36,2.18,19.18,19362.0,32.11,603099,3.52
+150136,Public Doctoral R2,Public,IN,13988,77.7,61.56,64.36,2.8,38.33,13877.0,44.36,446517,2.82
+133650,Public Doctoral R2,Public,FL,7582,89.18,61.48,64.36,2.88,57.81,15220.0,40.39,224945,4.33
+240727,Public Doctoral R2,Public,WY,7944,79.68,61.35,64.36,3.01,27.95,13647.0,44.95,1660170,3.81
+186371,Public Doctoral R2,Public,NJ,3753,80.0,61.02,64.36,3.34,48.66,15732.0,38.79,0,0.0
+142115,Public Doctoral R2,Public,ID,17674,78.85,60.97,64.36,3.39,22.47,16035.0,38.02,516418,2.23
+200280,Public Doctoral R2,Public,ND,9981,84.02,60.97,64.36,3.39,20.28,18131.0,33.63,730621,3.4
+159647,Public Doctoral R2,Public,LA,8312,82.2,60.57,64.36,3.79,25.43,11959.0,50.65,448241,7.34
+142285,Public Doctoral R2,Public,ID,7747,75.59,60.36,64.36,4.0,27.93,15321.0,39.4,1289989,1.64
+219471,Public Doctoral R2,Public,SD,5439,79.34,59.92,64.36,4.44,20.33,20028.0,29.92,404403,3.78
+149222,Public Doctoral R2,Public,IL,8494,66.8,59.29,64.36,5.07,44.02,12554.0,47.23,1149869,2.56
+169248,Public Doctoral R2,Public,MI,10035,75.36,59.1,64.36,5.26,36.35,17201.0,34.36,446713,3.33
+172699,Public Doctoral R2,Public,MI,12568,81.12,58.58,64.36,5.78,31.94,13902.0,42.14,676985,3.0
+105330,Public Doctoral R2,Public,AZ,22903,75.48,58.54,64.36,5.82,35.66,17265.0,33.91,1098806,2.18
+110556,Public Doctoral R2,Public,CA,21605,81.57,58.19,64.36,6.17,61.94,5418.0,107.4,318150,3.0
+171571,Public Doctoral R2,Public,MI,12351,77.94,57.98,64.36,6.38,38.65,11815.0,49.07,692649,3.27
+199148,Public Doctoral R2,Public,NC,14062,78.91,57.93,64.36,6.43,55.72,12291.0,47.13,989109,4.32
+106458,Public Doctoral R2,Public,AR,9110,78.12,57.67,64.36,6.69,42.86,15441.0,37.35,142058,2.82
+206084,Public Doctoral R2,Public,OH,9770,77.3,57.51,64.36,6.85,32.37,16406.0,35.05,1239177,2.75
+178402,Public Doctoral R2,Public,MO,6817,75.36,56.42,64.36,7.94,30.96,13778.0,40.95,1275090,4.79
+199102,Public Doctoral R2,Public,NC,12182,77.52,56.1,64.36,8.26,56.86,9884.0,56.76,0,0.0
+221847,Public Doctoral R2,Public,TN,8698,78.16,56.04,64.36,8.32,36.78,16830.0,33.3,190509,4.33
+227881,Public Doctoral R2,Public,TX,17743,73.25,55.53,64.36,8.83,47.12,14788.0,37.55,250491,2.72
+220075,Public Doctoral R2,Public,TN,10004,75.72,55.3,64.36,9.06,39.96,14208.0,38.92,421179,1.73
+228459,Public Doctoral R2,Public,TX,36177,80.08,54.95,64.36,9.41,41.45,16660.0,32.98,546504,3.97
+227368,Public Doctoral R2,Public,TX,28666,81.11,54.74,64.36,9.62,68.06,4858.0,112.68,363869,2.57
+102094,Public Doctoral R2,Public,AL,8879,75.74,54.56,64.36,9.8,44.65,16801.0,32.47,857901,3.17
+151111,Public Doctoral R2,Public,IN,13830,72.19,54.3,64.36,10.06,43.17,9479.0,57.28,3000633,4.96
+139931,Public Doctoral R2,Public,GA,21790,77.83,53.63,64.36,10.73,39.69,16785.0,31.95,394799,3.11
+220978,Public Doctoral R2,Public,TN,16301,79.52,53.6,64.36,10.76,37.07,12562.0,42.67,215305,2.63
+188030,Public Doctoral R2,Public,NM,11946,73.38,53.57,64.36,10.79,48.05,6313.0,84.86,1283600,3.44
+200800,Public Doctoral R2,Public,OH,9052,72.98,53.23,64.36,11.13,33.64,13072.0,40.72,1047313,4.19
+110510,Public Doctoral R2,Public,CA,15023,79.59,52.99,64.36,11.37,63.08,3946.0,134.29,208739,2.45
+209807,Public Doctoral R2,Public,OR,13182,76.11,52.92,64.36,11.44,46.3,8337.0,63.48,1099485,2.27
+237525,Public Doctoral R2,Public,WV,7266,72.18,52.88,64.36,11.48,38.76,7341.0,72.03,251451,3.42
+156125,Public Doctoral R2,Public,KS,10780,69.3,52.4,64.36,11.96,35.06,10307.0,50.84,421480,3.52
+213020,Public Doctoral R2,Public,PA,6764,75.34,51.75,64.36,12.61,38.68,17391.0,29.76,134087,2.74
+202134,Public Doctoral R2,Public,OH,8969,70.32,51.39,64.36,12.97,46.41,13754.0,37.36,575003,3.38
+181394,Public Doctoral R2,Public,NE,11488,77.87,51.16,64.36,13.2,39.08,12898.0,39.67,437831,3.24
+166638,Public Doctoral R2,Public,MA,11512,70.41,51.13,64.36,13.23,48.06,22548.0,22.68,945665,4.78
+122597,Public Doctoral R2,Public,CA,18639,82.7,50.3,64.36,14.06,46.37,9803.0,51.31,765110,2.33
+486840,Public Doctoral R2,Public,GA,41254,76.72,50.11,64.36,14.25,40.88,16325.0,30.7,393709,2.84
+243221,Public Doctoral R2,Public,PR,8572,77.18,49.7,64.36,14.66,72.89,11860.0,41.91,0,0.0
+190567,Public Doctoral R2,Public,NY,12505,79.26,49.61,64.36,14.75,63.33,1557.0,318.63,0,0.0
+167987,Public Doctoral R2,Public,MA,5221,63.6,49.23,64.36,15.13,41.35,20319.0,24.23,372856,5.14
+228529,Public Doctoral R2,Public,TX,12673,69.85,49.17,64.36,15.19,34.92,20525.0,23.96,0,0.0
+110574,Public Doctoral R2,Public,CA,9809,75.69,49.02,64.36,15.34,49.42,6858.0,71.48,154444,4.25
+147703,Public Doctoral R2,Public,IL,11301,69.62,48.48,64.36,15.88,51.72,14505.0,33.42,1206230,4.74
+482149,Public Doctoral R2,Public,GA,5613,75.56,48.18,64.36,16.18,42.99,12017.0,40.09,1627269,3.64
+228802,Public Doctoral R2,Public,TX,7440,76.78,47.14,64.36,17.22,46.39,13476.0,34.98,108374,2.49
+227526,Public Doctoral R2,Public,TX,8877,75.62,46.26,64.36,18.1,71.17,13638.0,33.92,120274,3.08
+126580,Public Doctoral R2,Public,CO,8697,68.35,45.9,64.36,18.46,32.66,14954.0,30.69,388096,2.87
+169798,Public Doctoral R2,Public,MI,10055,68.75,45.55,64.36,18.81,39.62,16628.0,27.39,244899,2.62
+228705,Public Doctoral R2,Public,TX,4748,64.59,45.01,64.36,19.35,56.81,13212.0,34.07,152207,3.47
+175856,Public Doctoral R2,Public,MS,4600,62.35,43.0,64.36,21.36,74.56,34119.0,12.6,285193,4.02
+206604,Public Doctoral R2,Public,OH,6762,67.93,41.99,64.36,22.37,37.96,13715.0,30.62,897347,3.72
+163453,Public Doctoral R2,Public,MD,9019,73.34,41.57,64.36,22.79,60.97,14653.0,28.37,188200,3.41
+106245,Public Doctoral R2,Public,AR,4949,76.47,41.39,64.36,22.97,45.24,16882.0,24.52,254535,2.94
+142276,Public Doctoral R2,Public,ID,7583,71.98,41.02,64.36,23.34,31.1,8910.0,46.04,317470,4.47
+224147,Public Doctoral R2,Public,TX,8034,58.43,38.25,64.36,26.11,47.51,13843.0,27.63,177429,3.69
+159939,Public Doctoral R2,Public,LA,4638,66.79,37.58,64.36,26.78,49.7,7761.0,48.42,0,0.0
+102614,Public Doctoral R2,Public,AK,4207,74.06,36.92,64.36,27.44,28.06,7570.0,48.77,1366099,2.63
+163338,Public Doctoral R2,Public,MD,2391,61.79,34.65,64.36,29.71,58.83,17378.0,19.94,0,0.0
+221838,Public Doctoral R2,Public,TN,4848,33.5,34.03,64.36,30.33,57.48,12154.0,28.0,165417,3.49
+160621,Public Doctoral R2,Public,LA,5519,60.31,27.89,64.36,36.47,71.61,18631.0,14.97,0,0.0
+229063,Public Doctoral R2,Public,TX,6844,66.21,23.87,64.36,40.49,77.5,16494.0,14.47,79270,2.66
+110422,Public Doctoral/Master's,Public,CA,21996,95.55,86.57,55.56,-31.01,23.25,18832.0,45.97,0,0.0
+187134,Public Doctoral/Master's,Public,NJ,7105,91.32,85.26,55.56,-29.7,23.05,26752.0,31.87,195431,2.6
+217864,Public Doctoral/Master's,Public,SC,2705,85.78,78.95,55.56,-23.39,24.77,22019.0,35.86,0,0.0
+231712,Public Doctoral/Master's,Public,VA,4365,81.24,74.7,55.56,-19.14,20.49,22310.0,33.48,125001,5.52
+178615,Public Doctoral/Master's,Public,MO,2513,84.74,74.07,55.56,-18.51,19.69,12317.0,60.14,0,0.0
+196149,Public Doctoral/Master's,Public,NY,5901,81.09,72.16,55.56,-16.6,29.23,22125.0,32.61,0,0.0
+197869,Public Doctoral/Master's,Public,NC,19444,83.69,71.31,55.56,-15.75,30.86,16082.0,44.34,377485,2.64
+240329,Public Doctoral/Master's,Public,WI,9277,86.51,71.01,55.56,-15.45,17.09,17064.0,41.61,137772,2.55
+196167,Public Doctoral/Master's,Public,NY,3869,86.99,70.31,55.56,-14.75,28.76,18952.0,37.1,0,0.0
+190512,Public Doctoral/Master's,Public,NY,16154,88.6,69.66,55.56,-14.1,60.86,657.0,1060.27,0,0.0
+196176,Public Doctoral/Master's,Public,NY,6086,85.02,68.68,55.56,-13.12,34.68,19499.0,35.22,0,0.0
+154095,Public Doctoral/Master's,Public,IA,7529,81.66,68.62,55.56,-13.06,27.97,16038.0,42.79,232489,1.43
+186876,Public Doctoral/Master's,Public,NJ,7537,78.59,68.48,55.56,-12.92,47.75,24030.0,28.5,81765,1.88
+216038,Public Doctoral/Master's,Public,PA,6788,84.01,68.28,55.56,-12.72,34.02,19972.0,34.19,0,0.0
+377555,Public Doctoral/Master's,Public,WA,5457,85.84,68.14,55.56,-12.58,33.22,13802.0,49.37,247530,9.76
+110529,Public Doctoral/Master's,Public,CA,25042,87.38,67.83,55.56,-12.27,51.25,9404.0,72.13,0,0.0
+186201,Public Doctoral/Master's,Public,NJ,4898,83.61,67.74,55.56,-12.18,31.48,16382.0,41.35,0,0.0
+122755,Public Doctoral/Master's,Public,CA,27601,86.84,67.7,55.56,-12.14,38.84,14241.0,47.54,669443,2.7
+164076,Public Doctoral/Master's,Public,MD,16136,82.77,66.99,55.56,-11.43,39.39,18120.0,36.97,283404,2.67
+196185,Public Doctoral/Master's,Public,NY,4643,75.51,66.14,55.56,-10.58,39.54,18369.0,36.01,0,0.0
+217819,Public Doctoral/Master's,Public,SC,10558,81.96,65.31,55.56,-9.75,22.99,18177.0,35.93,273046,4.47
+170082,Public Doctoral/Master's,Public,MI,18854,76.32,64.62,55.56,-9.06,36.19,16495.0,39.18,244569,1.89
+174233,Public Doctoral/Master's,Public,MN,7336,81.14,63.81,55.56,-8.25,21.84,17395.0,36.68,618661,3.35
+409698,Public Doctoral/Master's,Public,CA,6819,79.87,62.55,55.56,-6.99,48.52,13861.0,45.13,86672,1.64
+232566,Public Doctoral/Master's,Public,VA,3015,79.77,62.01,55.56,-6.45,30.24,20773.0,29.85,0,0.0
+240268,Public Doctoral/Master's,Public,WI,8895,81.75,62.01,55.56,-6.45,22.92,16133.0,38.44,195133,3.56
+230603,Public Doctoral/Master's,Public,UT,9289,75.52,61.8,55.56,-6.24,26.59,10887.0,56.76,0,0.0
+181215,Public Doctoral/Master's,Public,NE,4088,79.96,61.59,55.56,-6.03,40.59,17891.0,34.43,0,0.0
+163851,Public Doctoral/Master's,Public,MD,6057,77.66,61.26,55.56,-5.7,28.74,17445.0,35.12,77511,2.05
+200004,Public Doctoral/Master's,Public,NC,10024,79.11,61.12,55.56,-5.56,39.22,13025.0,46.93,169917,2.32
+237011,Public Doctoral/Master's,Public,WA,13544,79.37,60.82,55.56,-5.26,26.64,19963.0,30.47,426581,1.93
+179557,Public Doctoral/Master's,Public,MO,6373,75.76,60.76,55.56,-5.2,32.51,17110.0,35.51,0,0.0
+171137,Public Doctoral/Master's,Public,MI,5952,82.49,60.53,55.56,-4.97,50.88,7863.0,76.98,279768,4.04
+377564,Public Doctoral/Master's,Public,WA,4185,79.97,60.46,55.56,-4.9,47.87,11900.0,50.81,147925,3.44
+110538,Public Doctoral/Master's,Public,CA,13631,81.63,60.26,55.56,-4.7,45.96,14157.0,42.57,155941,2.35
+139861,Public Doctoral/Master's,Public,GA,5947,82.35,60.14,55.56,-4.58,19.93,20803.0,28.91,0,0.0
+157401,Public Doctoral/Master's,Public,KY,6688,75.65,59.87,55.56,-4.31,36.93,7350.0,81.46,116770,2.09
+138354,Public Doctoral/Master's,Public,FL,9330,88.76,59.5,55.56,-3.94,37.45,9443.0,63.01,230536,2.69
+179566,Public Doctoral/Master's,Public,MO,13313,77.25,59.09,55.56,-3.53,24.04,17270.0,34.22,0,0.0
+175272,Public Doctoral/Master's,Public,MN,5144,79.04,59.0,55.56,-3.44,28.12,17413.0,33.88,0,0.0
+190594,Public Doctoral/Master's,Public,NY,16289,77.65,58.95,55.56,-3.39,59.46,1051.0,560.89,0,0.0
+240462,Public Doctoral/Master's,Public,WI,5837,79.03,58.34,55.56,-2.78,25.53,15451.0,37.76,0,0.0
+196194,Public Doctoral/Master's,Public,NY,5473,70.45,58.23,55.56,-2.67,42.78,16300.0,35.72,106369,6.69
+240471,Public Doctoral/Master's,Public,WI,4205,76.45,57.96,55.56,-2.4,24.12,14703.0,39.42,75938,4.62
+155025,Public Doctoral/Master's,Public,KS,2239,76.85,57.27,55.56,-1.71,36.31,14364.0,39.87,0,0.0
+168430,Public Doctoral/Master's,Public,MA,3930,78.14,57.11,55.56,-1.55,34.28,13866.0,41.19,0,0.0
+433660,Public Doctoral/Master's,Public,FL,13874,83.22,56.91,55.56,-1.35,32.2,11555.0,49.25,106296,3.73
+110608,Public Doctoral/Master's,Public,CA,32691,73.44,56.8,55.56,-1.24,61.1,6346.0,89.51,463315,4.94
+149231,Public Doctoral/Master's,Public,IL,8750,75.7,56.46,55.56,-0.9,37.26,13111.0,43.06,229679,2.47
+196112,Public Doctoral/Master's,Public,NY,1849,69.15,56.44,55.56,-0.88,41.41,12893.0,43.78,0,0.0
+181783,Public Doctoral/Master's,Public,NE,3010,72.39,56.43,55.56,-0.87,28.24,15534.0,36.33,0,0.0
+157951,Public Doctoral/Master's,Public,KY,12155,78.31,55.85,55.56,-0.29,35.96,11789.0,47.37,261564,2.54
+221740,Public Doctoral/Master's,Public,TN,10074,72.52,55.84,55.56,-0.28,38.7,15026.0,37.16,234012,2.85
+173920,Public Doctoral/Master's,Public,MN,11703,80.25,55.68,55.56,-0.12,25.14,19702.0,28.26,103963,1.43
+196246,Public Doctoral/Master's,Public,NY,3769,73.2,55.67,55.56,-0.11,43.42,15606.0,35.67,0,0.0
+240189,Public Doctoral/Master's,Public,WI,9405,78.04,55.62,55.56,-0.06,29.1,13737.0,40.49,154393,3.93
+101709,Public Doctoral/Master's,Public,AL,2151,72.75,55.6,55.56,-0.04,35.88,18760.0,29.64,0,0.0
+101879,Public Doctoral/Master's,Public,AL,5811,79.69,55.56,55.56,0.0,27.5,17850.0,31.13,0,0.0
+213349,Public Doctoral/Master's,Public,PA,6180,77.79,55.39,55.56,0.17,35.55,22146.0,25.01,0,0.0
+237367,Public Doctoral/Master's,Public,WV,2590,67.39,55.39,55.56,0.17,38.19,10060.0,55.06,0,0.0
+196158,Public Doctoral/Master's,Public,NY,2755,76.24,55.32,55.56,0.24,40.85,15275.0,36.22,73263,1.85
+123572,Public Doctoral/Master's,Public,CA,5166,79.2,55.26,55.56,0.3,40.48,10759.0,51.36,268891,3.28
+228431,Public Doctoral/Master's,Public,TX,8728,71.69,55.16,55.56,0.4,44.74,15928.0,34.63,0,0.0
+441937,Public Doctoral/Master's,Public,CA,5013,72.43,54.93,55.56,0.63,52.27,8534.0,64.37,0,0.0
+366711,Public Doctoral/Master's,Public,CA,14877,78.64,54.9,55.56,0.66,46.82,10939.0,50.19,223518,2.75
+196200,Public Doctoral/Master's,Public,NY,1823,77.67,54.84,55.56,0.72,42.59,13628.0,40.24,0,0.0
+214041,Public Doctoral/Master's,Public,PA,5728,77.11,54.81,55.56,0.75,34.07,18817.0,29.13,0,0.0
+110592,Public Doctoral/Master's,Public,CA,19562,71.85,54.57,55.56,0.99,69.75,2385.0,228.81,468340,4.49
+110617,Public Doctoral/Master's,Public,CA,28350,81.91,54.42,55.56,1.14,53.08,11186.0,48.65,259033,3.83
+157447,Public Doctoral/Master's,Public,KY,8246,75.51,54.4,55.56,1.16,31.22,8976.0,60.61,139194,2.41
+129215,Public Doctoral/Master's,Public,CT,3418,83.74,54.39,55.56,1.17,30.45,20502.0,26.53,0,0.0
+218724,Public Doctoral/Master's,Public,SC,10377,77.43,54.2,55.56,1.36,29.7,15287.0,35.45,0,0.0
+171456,Public Doctoral/Master's,Public,MI,6556,77.96,54.01,55.56,1.55,34.1,12759.0,42.33,0,0.0
+106704,Public Doctoral/Master's,Public,AR,7762,73.31,53.92,55.56,1.64,45.84,16423.0,32.83,106901,2.9
+190600,Public Doctoral/Master's,Public,NY,11590,81.6,53.78,55.56,1.78,63.58,1110.0,484.5,0,0.0
+148654,Public Doctoral/Master's,Public,IL,2263,74.8,53.39,55.56,2.17,43.96,7528.0,70.92,0,0.0
+240480,Public Doctoral/Master's,Public,WI,7306,73.83,53.38,55.56,2.18,34.62,14757.0,36.17,90061,2.28
+190664,Public Doctoral/Master's,Public,NY,12550,78.68,53.16,55.56,2.4,50.79,1272.0,417.92,0,0.0
+190549,Public Doctoral/Master's,Public,NY,10543,80.12,53.13,55.56,2.43,58.98,950.0,559.26,0,0.0
+174358,Public Doctoral/Master's,Public,MN,3072,74.96,52.83,55.56,2.73,34.78,17601.0,30.02,0,0.0
+165820,Public Doctoral/Master's,Public,MA,2752,69.47,52.76,55.56,2.8,39.51,13803.0,38.22,0,0.0
+155061,Public Doctoral/Master's,Public,KS,9733,76.88,52.73,55.56,2.83,26.44,16333.0,32.28,0,0.0
+206695,Public Doctoral/Master's,Public,OH,7961,75.73,52.72,55.56,2.84,35.71,9161.0,57.55,136259,2.71
+240417,Public Doctoral/Master's,Public,WI,5842,78.9,52.5,55.56,3.06,26.58,17533.0,29.94,0,0.0
+219347,Public Doctoral/Master's,Public,SD,2071,84.09,52.25,55.56,3.31,21.21,20827.0,25.09,215417,5.43
+110495,Public Doctoral/Master's,Public,CA,8385,82.46,52.23,55.56,3.33,59.74,3565.0,146.51,0,0.0
+165024,Public Doctoral/Master's,Public,MA,7829,75.12,52.06,55.56,3.5,36.43,18061.0,28.82,0,0.0
+156082,Public Doctoral/Master's,Public,KS,4562,68.03,52.03,55.56,3.53,38.72,11023.0,47.2,0,0.0
+178624,Public Doctoral/Master's,Public,MO,4378,73.92,52.0,55.56,3.56,31.86,16120.0,32.26,0,0.0
+176965,Public Doctoral/Master's,Public,MO,5648,73.63,51.92,55.56,3.64,29.94,15554.0,33.38,0,0.0
+183080,Public Doctoral/Master's,Public,NH,3153,68.45,51.79,55.56,3.77,32.65,19530.0,26.52,0,0.0
+218964,Public Doctoral/Master's,Public,SC,3523,73.61,51.59,55.56,3.97,44.77,16375.0,31.51,0,0.0
+221768,Public Doctoral/Master's,Public,TN,4866,76.96,51.43,55.56,4.13,37.6,10211.0,50.37,0,0.0
+498571,Public Doctoral/Master's,Public,PA,7451,71.69,51.37,55.56,4.19,44.5,17839.0,28.8,0,0.0
+159966,Public Doctoral/Master's,Public,LA,4737,76.6,51.22,55.56,4.34,39.42,13357.0,38.35,0,0.0
+130776,Public Doctoral/Master's,Public,CT,3511,73.19,51.15,55.56,4.41,41.8,16754.0,30.53,0,0.0
+173124,Public Doctoral/Master's,Public,MN,3139,72.67,51.13,55.56,4.43,35.02,16327.0,31.32,0,0.0
+234827,Public Doctoral/Master's,Public,WA,7833,70.05,50.99,55.56,4.57,31.44,21201.0,24.05,136673,1.55
+156620,Public Doctoral/Master's,Public,KY,12318,76.93,50.94,55.56,4.62,46.73,11925.0,42.72,115936,4.45
+159993,Public Doctoral/Master's,Public,LA,5022,72.75,50.85,55.56,4.71,38.1,12218.0,41.62,79080,3.29
+172051,Public Doctoral/Master's,Public,MI,5989,77.57,50.65,55.56,4.91,40.9,12147.0,41.7,0,0.0
+229814,Public Doctoral/Master's,Public,TX,6917,69.63,50.5,55.56,5.06,45.42,17909.0,28.2,0,0.0
+102368,Public Doctoral/Master's,Public,AL,9805,71.21,50.32,55.56,5.24,45.67,13943.0,36.09,0,0.0
+196121,Public Doctoral/Master's,Public,NY,5784,71.77,50.32,55.56,5.24,43.31,17315.0,29.06,113183,2.84
+237792,Public Doctoral/Master's,Public,WV,2344,71.38,50.31,55.56,5.25,30.69,7940.0,63.36,0,0.0
+130493,Public Doctoral/Master's,Public,CT,6295,77.87,49.93,55.56,5.63,43.01,21029.0,23.74,106814,2.94
+442569,Public Doctoral/Master's,Public,AR,2833,30.26,49.91,55.56,5.65,55.96,9940.0,50.21,0,0.0
+128771,Public Doctoral/Master's,Public,CT,7822,77.11,49.74,55.56,5.82,41.96,15537.0,32.01,89601,2.04
+144892,Public Doctoral/Master's,Public,IL,4188,71.71,49.51,55.56,6.05,31.29,12717.0,38.93,133188,2.17
+149772,Public Doctoral/Master's,Public,IL,4410,61.37,49.37,55.56,6.19,30.43,10018.0,49.28,157898,4.53
+127741,Public Doctoral/Master's,Public,CO,5598,75.85,49.25,55.56,6.31,33.16,18711.0,26.32,207198,1.39
+229179,Public Doctoral/Master's,Public,TX,8767,69.55,48.9,55.56,6.66,48.85,11060.0,44.21,164269,2.82
+167729,Public Doctoral/Master's,Public,MA,4291,75.25,48.85,55.56,6.71,41.42,12921.0,37.81,0,0.0
+175342,Public Doctoral/Master's,Public,MS,2363,76.65,48.82,55.56,6.74,74.45,14791.0,33.01,0,0.0
+226152,Public Doctoral/Master's,Public,TX,6667,77.83,48.79,55.56,6.77,67.94,336.0,1452.08,107533,3.16
+216010,Public Doctoral/Master's,Public,PA,4086,76.81,48.76,55.56,6.8,33.77,21129.0,23.08,0,0.0
+219082,Public Doctoral/Master's,Public,SD,2071,75.46,48.74,55.56,6.82,20.38,20554.0,23.71,0,0.0
+168263,Public Doctoral/Master's,Public,MA,3615,73.9,48.6,55.56,6.96,39.25,16484.0,29.48,0,0.0
+185262,Public Doctoral/Master's,Public,NJ,11433,76.07,48.49,55.56,7.07,53.75,14465.0,33.52,0,0.0
+175078,Public Doctoral/Master's,Public,MN,2315,73.71,48.46,55.56,7.1,14.11,16501.0,29.37,0,0.0
+155681,Public Doctoral/Master's,Public,KS,4210,77.19,48.38,55.56,7.18,35.73,14291.0,33.85,0,0.0
+157386,Public Doctoral/Master's,Public,KY,4578,65.01,48.24,55.56,7.32,29.38,9912.0,48.67,0,0.0
+190637,Public Doctoral/Master's,Public,NY,10696,73.07,48.23,55.56,7.33,62.55,541.0,891.5,0,0.0
+110486,Public Doctoral/Master's,Public,CA,8577,78.83,48.22,55.56,7.34,64.92,4001.0,120.52,104136,3.63
+233277,Public Doctoral/Master's,Public,VA,6038,75.57,47.99,55.56,7.57,44.44,13701.0,35.03,84126,1.95
+196264,Public Doctoral/Master's,Public,NY,7585,65.71,47.78,55.56,7.78,42.88,11131.0,42.93,0,0.0
+101480,Public Doctoral/Master's,Public,AL,7036,64.57,47.52,55.56,8.04,44.25,17111.0,27.77,0,0.0
+199157,Public Doctoral/Master's,Public,NC,6081,72.71,47.41,55.56,8.15,64.22,16708.0,28.38,126451,3.68
+159717,Public Doctoral/Master's,Public,LA,5005,68.44,47.38,55.56,8.18,40.82,11228.0,42.2,0,0.0
+199999,Public Doctoral/Master's,Public,NC,4170,77.25,47.25,55.56,8.31,72.09,12817.0,36.87,0,0.0
+240365,Public Doctoral/Master's,Public,WI,6877,69.3,47.16,55.56,8.4,17.84,16492.0,28.6,156936,2.28
+243197,Public Doctoral/Master's,Public,PR,9539,87.01,46.73,55.56,8.83,66.93,14997.0,31.16,0,0.0
+240277,Public Doctoral/Master's,Public,WI,6341,65.91,46.67,55.56,8.89,24.63,12211.0,38.22,0,0.0
+151333,Public Doctoral/Master's,Public,IN,2352,69.34,46.47,55.56,9.09,38.34,5707.0,81.43,0,0.0
+160612,Public Doctoral/Master's,Public,LA,9514,72.53,46.36,55.56,9.2,35.51,12468.0,37.18,113149,1.96
+107983,Public Doctoral/Master's,Public,AR,2708,66.16,45.91,55.56,9.65,49.22,16015.0,28.67,0,0.0
+174020,Public Doctoral/Master's,Public,MN,5616,67.54,45.91,55.56,9.65,57.3,26556.0,17.29,0,0.0
+212115,Public Doctoral/Master's,Public,PA,4814,72.13,45.68,55.56,9.88,47.39,21084.0,21.67,0,0.0
+165866,Public Doctoral/Master's,Public,MA,2566,70.99,45.65,55.56,9.91,43.13,15951.0,28.62,0,0.0
+207865,Public Doctoral/Master's,Public,OK,3514,67.7,45.6,55.56,9.96,40.17,15278.0,29.85,0,0.0
+225414,Public Doctoral/Master's,Public,TX,6078,74.44,45.49,55.56,10.07,48.38,11852.0,38.38,112819,3.53
+222831,Public Doctoral/Master's,Public,TX,5643,68.64,45.18,55.56,10.38,31.01,13394.0,33.73,0,0.0
+162584,Public Doctoral/Master's,Public,MD,2909,69.28,44.93,55.56,10.63,32.55,16768.0,26.8,0,0.0
+200253,Public Doctoral/Master's,Public,ND,2062,66.48,44.87,55.56,10.69,29.41,11490.0,39.05,0,0.0
+217420,Public Doctoral/Master's,Public,RI,5049,73.34,44.66,55.56,10.9,43.17,10959.0,40.75,0,0.0
+141264,Public Doctoral/Master's,Public,GA,6622,71.87,44.63,55.56,10.93,56.18,10804.0,41.31,0,0.0
+151324,Public Doctoral/Master's,Public,IN,6188,65.85,44.47,55.56,11.09,45.92,10103.0,44.02,248500,6.14
+174783,Public Doctoral/Master's,Public,MN,5088,70.65,44.46,55.56,11.1,23.4,16062.0,27.68,0,0.0
+210429,Public Doctoral/Master's,Public,OR,3103,72.74,44.46,55.56,11.1,45.85,17140.0,25.94,0,0.0
+187444,Public Doctoral/Master's,Public,NJ,6614,73.94,44.31,55.56,11.25,50.52,18533.0,23.91,0,0.0
+490805,Public Doctoral/Master's,Public,IN,5671,65.7,44.28,55.56,11.28,29.18,6223.0,71.16,289641,5.61
+188304,Public Doctoral/Master's,Public,NM,2026,58.05,44.22,55.56,11.34,47.55,6328.0,69.88,0,0.0
+169910,Public Doctoral/Master's,Public,MI,8106,77.62,44.15,55.56,11.41,40.77,8402.0,52.55,0,0.0
+199281,Public Doctoral/Master's,Public,NC,5330,71.64,43.74,55.56,11.82,53.08,10522.0,41.57,0,0.0
+141334,Public Doctoral/Master's,Public,GA,7520,77.5,43.73,55.56,11.83,40.26,11787.0,37.1,86351,1.87
+115755,Public Doctoral/Master's,Public,CA,5612,75.99,43.68,55.56,11.88,45.7,13751.0,31.76,0,0.0
+218645,Public Doctoral/Master's,Public,SC,2962,66.78,43.6,55.56,11.96,43.64,14565.0,29.93,0,0.0
+160038,Public Doctoral/Master's,Public,LA,5519,70.87,43.56,55.56,12.0,37.89,12842.0,33.92,0,0.0
+240426,Public Doctoral/Master's,Public,WI,1807,71.83,43.38,55.56,12.18,31.47,13843.0,31.34,0,0.0
+161554,Public Doctoral/Master's,Public,ME,4222,73.94,43.22,55.56,12.34,31.76,14927.0,28.95,136306,2.33
+235097,Public Doctoral/Master's,Public,WA,6222,67.4,43.17,55.56,12.39,41.38,13647.0,31.63,79923,1.84
+171146,Public Doctoral/Master's,Public,MI,4411,77.78,42.88,55.56,12.68,44.58,8320.0,51.54,91699,3.41
+196237,Public Doctoral/Master's,Public,NY,4162,71.77,42.64,55.56,12.92,53.4,8991.0,47.43,0,0.0
+210146,Public Doctoral/Master's,Public,OR,2751,67.85,42.6,55.56,12.96,26.9,20998.0,20.29,0,0.0
+130934,Public Doctoral/Master's,Public,DE,4398,69.95,42.37,55.56,13.19,48.7,19832.0,21.36,110753,3.17
+139366,Public Doctoral/Master's,Public,GA,5625,69.66,41.98,55.56,13.58,49.86,15711.0,26.72,0,0.0
+219046,Public Doctoral/Master's,Public,SD,1928,71.65,41.95,55.56,13.61,23.68,19252.0,21.79,0,0.0
+226833,Public Doctoral/Master's,Public,TX,4087,63.93,41.91,55.56,13.65,46.73,11793.0,35.54,0,0.0
+219602,Public Doctoral/Master's,Public,TN,7560,69.97,41.89,55.56,13.67,49.52,9049.0,46.29,0,0.0
+110547,Public Doctoral/Master's,Public,CA,12538,73.65,41.67,55.56,13.89,68.34,7244.0,57.52,137649,3.69
+128106,Public Doctoral/Master's,Public,CO,3042,64.25,41.52,55.56,14.04,30.63,8851.0,46.91,0,0.0
+151388,Public Doctoral/Master's,Public,IN,2589,61.76,41.25,55.56,14.31,40.33,9117.0,45.25,0,0.0
+240374,Public Doctoral/Master's,Public,WI,2844,68.72,41.25,55.56,14.31,37.56,11233.0,36.72,0,0.0
+229018,Public Doctoral/Master's,Public,TX,3911,60.93,40.79,55.56,14.77,45.47,5070.0,80.45,0,0.0
+224554,Public Doctoral/Master's,Public,TX,9912,57.23,40.51,55.56,15.05,40.03,13974.0,28.99,115614,3.47
+141565,Public Doctoral/Master's,Public,HI,2160,72.75,40.18,55.56,15.38,47.38,10599.0,37.91,243740,2.67
+151102,Public Doctoral/Master's,Public,IN,5484,66.57,40.01,55.56,15.55,35.81,12471.0,32.08,0,0.0
+226091,Public Doctoral/Master's,Public,TX,8150,61.87,39.38,55.56,16.18,51.53,7984.0,49.32,191492,6.46
+240754,Public Doctoral/Master's,Public,GU,2515,76.61,39.32,55.56,16.24,51.12,9051.0,43.44,0,0.0
+185129,Public Doctoral/Master's,Public,NJ,3681,64.82,38.98,55.56,16.58,56.7,10591.0,36.8,0,0.0
+139719,Public Doctoral/Master's,Public,GA,2684,78.51,38.9,55.56,16.66,77.84,12421.0,31.32,0,0.0
+151379,Public Doctoral/Master's,Public,IN,3170,63.77,38.84,55.56,16.72,38.92,10026.0,38.74,0,0.0
+187648,Public Doctoral/Master's,Public,NM,3357,62.03,38.73,55.56,16.83,39.68,5238.0,73.94,0,0.0
+484905,Public Doctoral/Master's,Public,TX,2878,65.38,38.72,55.56,16.84,65.7,12111.0,31.97,0,0.0
+178341,Public Doctoral/Master's,Public,MO,3019,62.78,38.68,55.56,16.88,36.62,10836.0,35.7,0,0.0
+482680,Public Doctoral/Master's,Public,GA,16146,73.47,37.99,55.56,17.57,32.51,14185.0,26.78,0,0.0
+208646,Public Doctoral/Master's,Public,OR,2172,71.48,37.95,55.56,17.61,38.05,15665.0,24.23,0,0.0
+235167,Public Doctoral/Master's,Public,WA,2160,69.86,37.9,55.56,17.66,46.52,25154.0,15.07,0,0.0
+218061,Public Doctoral/Master's,Public,SC,2628,70.02,37.87,55.56,17.69,39.63,10890.0,34.78,0,0.0
+139311,Public Doctoral/Master's,Public,GA,4348,70.88,37.55,55.56,18.01,50.45,8868.0,42.34,0,0.0
+207263,Public Doctoral/Master's,Public,OK,4772,60.5,37.24,55.56,18.32,49.97,12424.0,29.97,0,0.0
+234155,Public Doctoral/Master's,Public,VA,5074,69.39,37.09,55.56,18.47,75.2,14893.0,24.9,0,0.0
+198543,Public Doctoral/Master's,Public,NC,5762,75.29,36.91,55.56,18.65,58.94,8500.0,43.42,0,0.0
+162007,Public Doctoral/Master's,Public,MD,5043,68.19,36.58,55.56,18.98,51.34,17835.0,20.51,0,0.0
+151360,Public Doctoral/Master's,Public,IN,2661,71.36,36.08,55.56,19.48,48.16,5567.0,64.81,0,0.0
+159009,Public Doctoral/Master's,Public,LA,4164,66.08,36.02,55.56,19.54,71.34,19214.0,18.75,0,0.0
+206941,Public Doctoral/Master's,Public,OK,10170,65.23,35.97,55.56,19.59,40.19,18348.0,19.6,0,0.0
+190558,Public Doctoral/Master's,Public,NY,9657,75.7,35.76,55.56,19.8,52.17,3153.0,113.42,0,0.0
+232937,Public Doctoral/Master's,Public,VA,5392,72.56,35.25,55.56,20.31,69.85,12180.0,28.94,74880,1.74
+101587,Public Doctoral/Master's,Public,AL,2974,64.88,34.89,55.56,20.67,64.21,11531.0,30.26,0,0.0
+100830,Public Doctoral/Master's,Public,AL,2542,67.57,34.88,55.56,20.68,43.83,13789.0,25.3,0,0.0
+178387,Public Doctoral/Master's,Public,MO,2219,53.79,34.78,55.56,20.78,29.56,16379.0,21.23,0,0.0
+151342,Public Doctoral/Master's,Public,IN,3933,65.09,34.72,55.56,20.84,48.15,8607.0,40.34,88175,3.17
+140960,Public Doctoral/Master's,Public,GA,2833,74.72,34.61,55.56,20.95,71.06,7542.0,45.89,0,0.0
+459949,Public Doctoral/Master's,Public,TX,6599,65.67,34.44,55.56,21.12,56.08,14298.0,24.09,0,0.0
+163204,Public Doctoral/Master's,Public,MD,49664,55.38,34.3,55.56,21.26,38.25,23144.0,14.82,0,0.0
+196130,Public Doctoral/Master's,Public,NY,5097,57.72,34.1,55.56,21.46,57.07,10886.0,31.32,0,0.0
+139764,Public Doctoral/Master's,Public,GA,2424,57.55,33.25,55.56,22.31,45.71,10170.0,32.69,0,0.0
+159416,Public Doctoral/Master's,Public,LA,2153,83.15,32.63,55.56,22.93,39.0,11101.0,29.39,185733,3.16
+218733,Public Doctoral/Master's,Public,SC,2934,56.46,31.56,55.56,24.0,73.83,18030.0,17.5,0,0.0
+127565,Public Doctoral/Master's,Public,CO,15002,62.89,31.48,55.56,24.08,39.94,13803.0,22.81,0,0.0
+207847,Public Doctoral/Master's,Public,OK,3018,63.43,31.47,55.56,24.09,47.24,7565.0,41.6,0,0.0
+180179,Public Doctoral/Master's,Public,MT,2626,55.56,31.1,55.56,24.46,28.09,15630.0,19.9,0,0.0
+100724,Public Doctoral/Master's,Public,AL,3477,69.75,30.7,55.56,24.86,71.97,9775.0,31.41,0,0.0
+102553,Public Doctoral/Master's,Public,AK,7212,70.68,30.69,55.56,24.87,26.54,13077.0,23.47,225596,2.83
+225432,Public Doctoral/Master's,Public,TX,12555,67.09,30.47,55.56,25.09,61.49,9828.0,31.0,0,0.0
+138716,Public Doctoral/Master's,Public,GA,5956,78.57,30.33,55.56,25.23,73.93,14511.0,20.9,0,0.0
+205443,Public Doctoral/Master's,Public,OH,2247,71.99,28.76,55.56,26.8,41.08,17766.0,16.19,0,0.0
+224545,Public Doctoral/Master's,Public,TX,1982,63.71,28.64,55.56,26.92,61.35,16934.0,16.91,0,0.0
+100654,Public Doctoral/Master's,Public,AL,6124,69.89,27.71,55.56,27.85,64.19,18255.0,15.18,0,0.0
+207041,Public Doctoral/Master's,Public,OK,2467,60.61,27.71,55.56,27.85,51.49,8722.0,31.77,0,0.0
+190691,Public Doctoral/Master's,Public,NY,4345,57.44,27.09,55.56,28.47,43.48,1956.0,138.5,0,0.0
+482158,Public Doctoral/Master's,Public,GA,6574,65.29,26.45,55.56,29.11,42.47,11448.0,23.1,0,0.0
+476975,Public Doctoral/Master's,Public,CO,6563,74.0,26.32,55.56,29.24,34.15,17732.0,14.84,0,0.0
+206914,Public Doctoral/Master's,Public,OK,2492,67.2,25.98,55.56,29.58,41.43,7472.0,34.77,0,0.0
+147776,Public Doctoral/Master's,Public,IL,3982,52.33,25.23,55.56,30.33,57.48,9377.0,26.91,73184,2.86
+145336,Public Doctoral/Master's,Public,IL,2556,56.22,22.94,55.56,32.62,57.79,15833.0,14.49,0,0.0
+225502,Public Doctoral/Master's,Public,TX,2513,65.1,21.68,55.56,33.88,51.75,8115.0,26.72,0,0.0
+162283,Public Doctoral/Master's,Public,MD,1844,66.22,21.03,55.56,34.53,57.0,12632.0,16.65,0,0.0
+154022,Public Doctoral/Master's,Public,AZ,20152,34.73,11.91,55.56,43.65,39.76,28679.0,4.15,0,0.0
+262086,Public Doctoral/Master's,Public,CA,4491,62.22,0.0,55.56,55.56,26.7,35957.0,0.0,0,0.0
+166674,Public Specialized/Other,Public,MA,1831,89.1,58.73,53.88,-4.85,33.83,26397.0,22.25,0,0.0
+436836,Public Specialized/Other,Public,CT,2432,81.6,55.4,53.88,-1.52,54.67,14226.0,38.94,0,0.0
+498562,Public Specialized/Other,Public,PA,9210,77.57,53.88,53.88,0.0,36.9,17468.0,30.84,0,0.0
+479956,Public Specialized/Other,Public,PA,7877,65.85,50.94,53.88,2.94,38.26,12651.0,40.27,0,0.0
+214591,Public Specialized/Other,Public,PA,3240,83.25,47.0,53.88,6.88,34.71,23165.0,20.29,0,0.0
+214704,Public Specialized/Other,Public,PA,1872,76.75,28.66,53.88,25.22,34.77,19570.0,14.64,0,0.0
+214713,Public Specialized/Other,Public,PA,4031,82.12,27.4,53.88,26.48,32.44,16753.0,16.36,0,0.0
+214801,Public Specialized/Other,Public,PA,2877,77.23,22.43,53.88,31.45,43.75,14429.0,15.55,0,0.0
+214689,Public Specialized/Other,Public,PA,2367,79.52,15.93,53.88,37.95,34.5,21714.0,7.34,0,0.0
