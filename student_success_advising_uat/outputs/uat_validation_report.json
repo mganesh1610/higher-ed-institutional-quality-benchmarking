@@ -1,0 +1,390 @@
+{
+  "datasets": {
+    "primary_student_cohort": {
+      "key": "uci_higher_ed_student_retention",
+      "name": "UCI Predict Students' Dropout and Academic Success (ID 697)",
+      "url": "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip",
+      "sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+      "rows": 4424
+    },
+    "national_institutional_context": {
+      "key": "us_ed_college_scorecard_ipeds_4yr",
+      "name": "U.S. Dept. of Education College Scorecard (IPEDS 4-Year Universities)",
+      "url": "https://collegescorecard.ed.gov/data/",
+      "sha256": "7bbb5638a09ea13a014e47637954d005561f4907dca7728b64202e76eeb02317",
+      "rows": 898,
+      "undergraduate_enrollment_represented": 7916342,
+      "carnegie_tiers_aggregated": 10
+    }
+  },
+  "retention_and_early_alert_metrics": {
+    "student_cohort_size": 4424,
+    "academic_programs_mapped": 17,
+    "advising_units_covered": 5,
+    "observed_dropouts": 1421,
+    "baseline_dropout_rate_pct": 32.12,
+    "rule_engine_roc_auc": 0.9115,
+    "cv_5fold_logistic_roc_auc": 0.9128,
+    "top_decile_size": 442,
+    "top_decile_dropout_rate_pct": 97.51,
+    "top_decile_attrition_lift_x": 3.04,
+    "critical_high_tier_students": 1195,
+    "critical_high_tier_precision_pct": 85.36,
+    "critical_high_tier_recall_pct": 71.78,
+    "critical_high_tier_lift_x": 2.66,
+    "active_case_dropout_capture_recall_pct": 93.1
+  },
+  "case_management_and_outreach_summary": {
+    "total_active_cases": 2490,
+    "distinct_routing_queues": 6,
+    "distinct_kb_articles_triggered": 6,
+    "p1_critical_24h_cases": 942,
+    "p2_high_48h_cases": 712,
+    "p3_standard_120h_cases": 836,
+    "total_outreach_touchpoints": 6218,
+    "sms_touchpoints_queued": 3455,
+    "email_and_portal_touchpoints_queued": 2763,
+    "unconsented_sms_dispatched": 0,
+    "ferpa_sms_cleartext_leaks": 0
+  },
+  "rbac_and_uat_governance": {
+    "rbac_roles_configured": 4,
+    "rbac_operations_governed": 9,
+    "rbac_policy_rules_enforced": 36,
+    "rbac_security_probes_executed": 18,
+    "rbac_unauthorized_attempts_blocked": 11,
+    "rbac_unauthorized_role_leaks": 0,
+    "uat_total_assertions": 28,
+    "uat_passed_assertions": 28,
+    "uat_pass_rate_pct": 100.0,
+    "all_uat_passed": true,
+    "uat_assertions": [
+      {
+        "id": "UAT-01",
+        "category": "Data_Parity",
+        "name": "Student Cohort SHA-256 Checksum & Row Parity",
+        "status": "PASS",
+        "observed": "4424/4424 rows; sha256_match=True",
+        "acceptance_criterion": "Verified dataset SHA-256 and 100% source-to-warehouse row count parity"
+      },
+      {
+        "id": "UAT-02",
+        "category": "Data_Parity",
+        "name": "Federal IPEDS / College Scorecard 10-Tier Aggregation Parity",
+        "status": "PASS",
+        "observed": "tiers=10, institutions=898, undergrads=7916342",
+        "acceptance_criterion": "898 four-year institutions aggregated across all 10 Carnegie tiers with verified SHA-256"
+      },
+      {
+        "id": "UAT-03",
+        "category": "Data_Parity",
+        "name": "Primary Key Uniqueness Across Warehouse Tables",
+        "status": "PASS",
+        "observed": "0",
+        "acceptance_criterion": "0 duplicate primary keys across students, cases, and touchpoints"
+      },
+      {
+        "id": "UAT-04",
+        "category": "Data_Parity",
+        "name": "Foreign Key Referential Integrity",
+        "status": "PASS",
+        "observed": "0",
+        "acceptance_criterion": "0 foreign-key constraint violations across cases and outreach touchpoints"
+      },
+      {
+        "id": "UAT-05",
+        "category": "Data_Parity",
+        "name": "SQLite Storage B-Tree Integrity",
+        "status": "PASS",
+        "observed": "ok",
+        "acceptance_criterion": "PRAGMA integrity_check == ok"
+      },
+      {
+        "id": "UAT-06",
+        "category": "Data_Parity",
+        "name": "Risk Score & Credit Ratio Domain Bounds",
+        "status": "PASS",
+        "observed": "0",
+        "acceptance_criterion": "0 out-of-range early-alert scores [0,100] or ratios/probabilities [0,1]"
+      },
+      {
+        "id": "UAT-07",
+        "category": "Degree_Audit_Rules",
+        "name": "Academic Program-to-Advising-Unit Crosswalk Completeness",
+        "status": "PASS",
+        "observed": "unmapped=0, distinct_programs=17",
+        "acceptance_criterion": "100% of academic degree programs mapped into the 5 advising units"
+      },
+      {
+        "id": "UAT-08",
+        "category": "Degree_Audit_Rules",
+        "name": "Past-Due Tuition Hold Milestone Detection & Case Trigger",
+        "status": "PASS",
+        "observed": "holds_triaged=528/528",
+        "acceptance_criterion": "100% of overdue-tuition students flagged FINANCIAL_TUITION_HOLD with active case"
+      },
+      {
+        "id": "UAT-09",
+        "category": "Degree_Audit_Rules",
+        "name": "Term 2 Critical Credit-Pace Deficit Classification",
+        "status": "PASS",
+        "observed": "misclassified=0",
+        "acceptance_criterion": "100% of non-hold students with <50% Term 2 credit approval or 0 evaluations flagged CRITICAL_MILESTONE_DEFICIT"
+      },
+      {
+        "id": "UAT-10",
+        "category": "Degree_Audit_Rules",
+        "name": "Empirical Top-Decile Early-Alert Attrition Lift",
+        "status": "PASS",
+        "observed": "lift=3.04x (precision=97.51%)",
+        "acceptance_criterion": "Top-decile early-alert cohort achieves >= 2.20x empirical attrition concentration lift"
+      },
+      {
+        "id": "UAT-11",
+        "category": "Degree_Audit_Rules",
+        "name": "Interpretable Rule Engine vs. 5-Fold CV Logistic Discrimination",
+        "status": "PASS",
+        "observed": "rule_auc=0.9115, cv_logistic_auc=0.9128, gap=0.0013",
+        "acceptance_criterion": "Both rule engine and 5-fold CV logistic model achieve ROC-AUC >= 0.85 within 0.05 AUC parity"
+      },
+      {
+        "id": "UAT-12",
+        "category": "Degree_Audit_Rules",
+        "name": "On-Track Low-Risk Alert Noise Suppression",
+        "status": "PASS",
+        "observed": "0",
+        "acceptance_criterion": "0 unnecessary CRM cases generated for on-track low-risk students without compliance flags"
+      },
+      {
+        "id": "UAT-13",
+        "category": "CRM_Case_Routing",
+        "name": "100% Eligible Alert-to-Case Creation Completeness",
+        "status": "PASS",
+        "observed": "2490/2490 active cases",
+        "acceptance_criterion": "1:1 deterministic mapping between triggered student alerts and active CRM cases"
+      },
+      {
+        "id": "UAT-14",
+        "category": "CRM_Case_Routing",
+        "name": "Rule-01 International Visa Credit-Load Compliance Precedence",
+        "status": "PASS",
+        "observed": "70/70 routed to QUEUE_INTL_VISA_ADVISING (KB-102)",
+        "acceptance_criterion": "100% of international compliance alerts routed to visa advising queue with KB-102"
+      },
+      {
+        "id": "UAT-15",
+        "category": "CRM_Case_Routing",
+        "name": "Rule-02 Accessibility Accommodation Queue Precedence",
+        "status": "PASS",
+        "observed": "31/31 routed to QUEUE_ACCESSIBILITY_SUPPORT (KB-103)",
+        "acceptance_criterion": "100% of eligible accessibility accommodation alerts routed with KB-103"
+      },
+      {
+        "id": "UAT-16",
+        "category": "CRM_Case_Routing",
+        "name": "Rule-03 Financial Hold & Bursar Aid Queue Routing",
+        "status": "PASS",
+        "observed": "595/595 routed to QUEUE_FIN_AID_HOLD (KB-101)",
+        "acceptance_criterion": "100% of remaining tuition-hold and critical/high debtor alerts routed with KB-101"
+      },
+      {
+        "id": "UAT-17",
+        "category": "CRM_Case_Routing",
+        "name": "Rules 04-06 Academic Probation, Scholarship & Degree Plan Routing",
+        "status": "PASS",
+        "observed": "1794/1794 matched; total_routing_mismatches=0",
+        "acceptance_criterion": "100% routing & KB-104/105/106 assignment accuracy across academic recovery queues"
+      },
+      {
+        "id": "UAT-18",
+        "category": "CRM_Case_Routing",
+        "name": "Priority-to-SLA Response Target Invariant",
+        "status": "PASS",
+        "observed": "mismatches=0",
+        "acceptance_criterion": "P1_CRITICAL == 24h, P2_HIGH == 48h, and P3_STANDARD == 120h across 100% of cases"
+      },
+      {
+        "id": "UAT-19",
+        "category": "CRM_Case_Routing",
+        "name": "Student-to-Case Academic Unit Ownership Alignment",
+        "status": "PASS",
+        "observed": "mismatches=0",
+        "acceptance_criterion": "0 unit ownership mismatches between student cohort record and assigned CRM case"
+      },
+      {
+        "id": "UAT-20",
+        "category": "Outreach_Compliance",
+        "name": "TCPA / Opt-In SMS Consent Enforcement",
+        "status": "PASS",
+        "observed": "unconsented_sms=0",
+        "acceptance_criterion": "0 SMS messages queued for opted-out students (sms_opt_in_flag == 0)"
+      },
+      {
+        "id": "UAT-21",
+        "category": "Outreach_Compliance",
+        "name": "Opted-Out Student Email Fallback Continuity",
+        "status": "PASS",
+        "observed": "covered=416/416",
+        "acceptance_criterion": "100% of SMS-opted-out active cases receive compliant Email/Portal fallback outreach"
+      },
+      {
+        "id": "UAT-22",
+        "category": "Outreach_Compliance",
+        "name": "FERPA Cleartext Sensitive-Term Redaction Across SMS Payloads",
+        "status": "PASS",
+        "observed": "redacted_compliant=3455/3455",
+        "acceptance_criterion": "0 sensitive financial-hold, probation, grade, or accommodation terms inside SMS bodies"
+      },
+      {
+        "id": "UAT-23",
+        "category": "Outreach_Compliance",
+        "name": "Quiet-Hours Scheduling & 48-Hour P1/P2 Escalation Coverage",
+        "status": "PASS",
+        "observed": "escalated=1654/1654, quiet_hour_violations=0",
+        "acceptance_criterion": "100% of P1/P2 cases scheduled for 48h booking prompt inside daytime local windows"
+      },
+      {
+        "id": "UAT-24",
+        "category": "RBAC_Security",
+        "name": "RBAC Policy Matrix Completeness (4 Roles x 9 Operations)",
+        "status": "PASS",
+        "observed": "36/36 policy rows",
+        "acceptance_criterion": "All 36 role-operation permission and masking policies explicitly persisted"
+      },
+      {
+        "id": "UAT-25",
+        "category": "RBAC_Security",
+        "name": "Advisor Unit-Isolation & Privilege-Escalation Block",
+        "status": "PASS",
+        "observed": "violations=0",
+        "acceptance_criterion": "Advisor strictly confined to ASSIGNED_UNIT_ONLY and blocked from bulk SMS, reassignment, and admin changes"
+      },
+      {
+        "id": "UAT-26",
+        "category": "RBAC_Security",
+        "name": "Read-Only Analyst FERPA PII Masking & Mutation Block",
+        "status": "PASS",
+        "observed": "violations=0",
+        "acceptance_criterion": "Read-Only Analyst restricted exclusively to PII-masked aggregate exports with 0 case view/edit grants"
+      },
+      {
+        "id": "UAT-27",
+        "category": "RBAC_Security",
+        "name": "Academic Unit Lead Scoped Caseload Delegation Boundary",
+        "status": "PASS",
+        "observed": "violations=0",
+        "acceptance_criterion": "Academic Unit Lead permitted unit caseload reassignment/outreach within own unit only; denied cross-unit & RBAC admin"
+      },
+      {
+        "id": "UAT-28",
+        "category": "RBAC_Security",
+        "name": "Adversarial RBAC Security Audit Probe Zero-Leak Verification",
+        "status": "PASS",
+        "observed": "18/18 probes matched (11 unauthorized attempts blocked)",
+        "acceptance_criterion": "100% of 18 positive and adversarial RBAC probes enforce expected ALLOW/DENY decisions with 0 leaks"
+      }
+    ]
+  },
+  "cohort_risk_tiers": [
+    {
+      "risk_tier": "Critical",
+      "student_count": 714,
+      "cohort_share_pct": 16.14,
+      "observed_dropouts": 670,
+      "observed_dropout_rate_pct": 93.84,
+      "attrition_risk_lift_x": 2.92,
+      "mean_early_alert_score": 79.72,
+      "mean_cv_logistic_prob": 0.9474,
+      "mean_sem1_credit_approval_pct": 11.44,
+      "mean_sem2_credit_approval_pct": 3.62
+    },
+    {
+      "risk_tier": "High",
+      "student_count": 481,
+      "cohort_share_pct": 10.87,
+      "observed_dropouts": 350,
+      "observed_dropout_rate_pct": 72.77,
+      "attrition_risk_lift_x": 2.27,
+      "mean_early_alert_score": 51.68,
+      "mean_cv_logistic_prob": 0.69,
+      "mean_sem1_credit_approval_pct": 55.62,
+      "mean_sem2_credit_approval_pct": 38.91
+    },
+    {
+      "risk_tier": "Moderate",
+      "student_count": 857,
+      "cohort_share_pct": 19.37,
+      "observed_dropouts": 257,
+      "observed_dropout_rate_pct": 29.99,
+      "attrition_risk_lift_x": 0.93,
+      "mean_early_alert_score": 29.86,
+      "mean_cv_logistic_prob": 0.2862,
+      "mean_sem1_credit_approval_pct": 71.09,
+      "mean_sem2_credit_approval_pct": 64.98
+    },
+    {
+      "risk_tier": "Low",
+      "student_count": 2372,
+      "cohort_share_pct": 53.62,
+      "observed_dropouts": 144,
+      "observed_dropout_rate_pct": 6.07,
+      "attrition_risk_lift_x": 0.19,
+      "mean_early_alert_score": 7.97,
+      "mean_cv_logistic_prob": 0.07,
+      "mean_sem1_credit_approval_pct": 93.55,
+      "mean_sem2_credit_approval_pct": 94.5
+    }
+  ],
+  "academic_unit_rollups": [
+    {
+      "academic_unit": "UNIT_BUSINESS_MGMT",
+      "enrolled_students": 1168,
+      "high_or_critical_students": 391,
+      "active_advising_cases": 776,
+      "p1_critical_24h_cases": 307,
+      "p2_high_48h_cases": 202,
+      "mean_term2_credit_approval_pct": 62.13,
+      "observed_attrition_pct": 39.47
+    },
+    {
+      "academic_unit": "UNIT_DESIGN_COMM",
+      "enrolled_students": 772,
+      "high_or_critical_students": 156,
+      "active_advising_cases": 475,
+      "p1_critical_24h_cases": 130,
+      "p2_high_48h_cases": 158,
+      "mean_term2_credit_approval_pct": 70.51,
+      "observed_attrition_pct": 30.31
+    },
+    {
+      "academic_unit": "UNIT_SOCIAL_EDU",
+      "enrolled_students": 762,
+      "high_or_critical_students": 177,
+      "active_advising_cases": 421,
+      "p1_critical_24h_cases": 144,
+      "p2_high_48h_cases": 127,
+      "mean_term2_credit_approval_pct": 72.32,
+      "observed_attrition_pct": 29.0
+    },
+    {
+      "academic_unit": "UNIT_ENG_AGRI_SCI",
+      "enrolled_students": 533,
+      "high_or_critical_students": 259,
+      "active_advising_cases": 419,
+      "p1_critical_24h_cases": 194,
+      "p2_high_48h_cases": 118,
+      "mean_term2_credit_approval_pct": 52.09,
+      "observed_attrition_pct": 49.53
+    },
+    {
+      "academic_unit": "UNIT_HEALTH_NURSING",
+      "enrolled_students": 1189,
+      "high_or_critical_students": 212,
+      "active_advising_cases": 399,
+      "p1_critical_24h_cases": 167,
+      "p2_high_48h_cases": 107,
+      "mean_term2_credit_approval_pct": 76.76,
+      "observed_attrition_pct": 20.27
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+risk_tier,student_count,cohort_share_pct,observed_dropouts,observed_dropout_rate_pct,attrition_risk_lift_x,mean_early_alert_score,mean_cv_logistic_prob,mean_sem1_credit_approval_pct,mean_sem2_credit_approval_pct
+Critical,714,16.14,670,93.84,2.92,79.72,0.9474,11.44,3.62
+High,481,10.87,350,72.77,2.27,51.68,0.69,55.62,38.91
+Moderate,857,19.37,257,29.99,0.93,29.86,0.2862,71.09,64.98
+Low,2372,53.62,144,6.07,0.19,7.97,0.07,93.55,94.5

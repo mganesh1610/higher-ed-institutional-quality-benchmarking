@@ -1,0 +1,11 @@
+carnegie_tier,institution_count,undergraduate_enrollment,mean_retention_rate,mean_grad_6yr_rate,mean_pell_grant_rate,mean_instructional_spend_fte,national_retention_tier_band
+Public Doctoral R1,106,2636037,0.8721,0.7271,0.3037,16912.19,High_Retention_80Plus
+Public Doctoral/Master's,232,1551497,0.728,0.4837,0.4193,9858.09,Mid_Retention_70_79
+Private Doctoral/Master's,242,1505823,0.7548,0.5831,0.3818,10242.42,Mid_Retention_70_79
+Public Doctoral R2,91,1136444,0.7704,0.5652,0.4153,12154.69,Mid_Retention_70_79
+Private Doctoral R1,38,364585,0.9553,0.9036,0.2016,52894.03,High_Retention_80Plus
+Private Doctoral R2,37,257448,0.8697,0.7476,0.2744,17849.59,High_Retention_80Plus
+Private Baccalaureate,72,173570,0.8719,0.7544,0.2544,21176.29,High_Retention_80Plus
+Public Baccalaureate,44,154432,0.7249,0.4327,0.4679,11294.2,Mid_Retention_70_79
+Private Specialized/Other,27,100769,0.8,0.4458,0.5355,7274.0,Mid_Retention_70_79
+Public Specialized/Other,9,35737,0.7922,0.4004,0.382,5591.11,Mid_Retention_70_79

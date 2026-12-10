@@ -1,0 +1,6 @@
+academic_unit,enrolled_students,high_or_critical_students,active_advising_cases,p1_critical_24h_cases,p2_high_48h_cases,mean_term2_credit_approval_pct,observed_attrition_pct
+UNIT_BUSINESS_MGMT,1168,391,776,307,202,62.13,39.47
+UNIT_DESIGN_COMM,772,156,475,130,158,70.51,30.31
+UNIT_SOCIAL_EDU,762,177,421,144,127,72.32,29.0
+UNIT_ENG_AGRI_SCI,533,259,419,194,118,52.09,49.53
+UNIT_HEALTH_NURSING,1189,212,399,167,107,76.76,20.27

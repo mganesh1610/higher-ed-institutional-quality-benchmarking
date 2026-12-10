@@ -28,6 +28,10 @@ flowchart LR
 - **Statistical Graduation-Driver Model (`n = 882` complete cases):** Multivariable OLS explains **75.5%** of cross-institution variance in 6-year graduation rates ($R^2 = 0.7545$, adjusted $R^2 = 0.7528$), cutting 5-fold cross-validated MAE from **15.20 pp** (national baseline) to **6.05 pp** (**60.2% error reduction**).
 - **Actionable Policy Levers:** First-year full-time retention ($t = 20.05$) and instructional investment per FTE ($t = 8.82$) are the strongest modifiable levers — a **+5 pp** retention gain corresponds to **+3.62 pp** higher 6-year completion, and combining **+4 pp** retention with **+10%** instructional investment per FTE corresponds to **+3.46 pp** higher completion.
 
+## Submodules & Enterprise Advising Extensions
+
+- **[`student_success_advising_uat/`](./student_success_advising_uat/README.md) — Student Success Advising, CRM Case Routing & Automated UAT Suite:** Extends the national 898-institution warehouse with **4,424 verified undergraduate degree-progress records** (`17` academic programs across `5` advising units), structured [Functional Requirements, As-Is/To-Be Workflows & RBAC Specification](./student_success_advising_uat/docs/functional_requirements_and_process_flows.md), deterministic degree-audit early-alert scoring (**`0.9115` ROC-AUC**; **`3.04x` top-decile attrition lift** at **`97.51%` precision**), 6-queue CRM Case Management & Knowledge Base (`KB-101`–`KB-106`) routing (**`2,490` active cases**, **`6,218` TCPA/FERPA-compliant SMS & Email touchpoints**), and **`28/28` (`100%`) automated UAT & RBAC boundary assertions** (`0` unauthorized role leaks).
+
 ## Repository Structure
 
 ```text
@@ -50,13 +54,22 @@ higher-ed-institutional-quality-benchmarking/
 │   ├── peer_tier_summary.csv
 │   ├── policy_sensitivity_scenarios.csv
 │   └── validation_report.json
+├── student_success_advising_uat/
+│   ├── README.md
+│   ├── run_advising_uat.py
+│   ├── data/uci_student_dropout_academic_success.csv
+│   ├── docs/functional_requirements_and_process_flows.md
+│   ├── sql/
+│   └── outputs/
 └── tests/
-    └── test_benchmarking.py
+    ├── test_benchmarking.py
+    └── test_student_success_advising_uat.py
 ```
 
 ## Quick Start
 
 ```bash
 PYTHONPATH=. python3 src/etl_and_benchmarking.py
-PYTHONPATH=. python3 -m unittest discover -s tests -v
+PYTHONPATH=. python3 student_success_advising_uat/run_advising_uat.py
+PYTHONPATH=. python3 -m unittest discover -v
 ```

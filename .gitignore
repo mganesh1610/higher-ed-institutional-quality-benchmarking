@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 outputs/institutional_quality.db
+student_success_advising_uat/outputs/advising_case_uat.db
