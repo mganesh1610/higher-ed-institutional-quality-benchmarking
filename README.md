@@ -28,9 +28,10 @@ flowchart LR
 - **Statistical Graduation-Driver Model (`n = 882` complete cases):** Multivariable OLS explains **75.5%** of cross-institution variance in 6-year graduation rates ($R^2 = 0.7545$, adjusted $R^2 = 0.7528$), cutting 5-fold cross-validated MAE from **15.20 pp** (national baseline) to **6.05 pp** (**60.2% error reduction**).
 - **Actionable Policy Levers:** First-year full-time retention ($t = 20.05$) and instructional investment per FTE ($t = 8.82$) are the strongest modifiable levers — a **+5 pp** retention gain corresponds to **+3.62 pp** higher 6-year completion, and combining **+4 pp** retention with **+10%** instructional investment per FTE corresponds to **+3.46 pp** higher completion.
 
-## Submodules & Enterprise Advising Extensions
+## Submodules & Enterprise Higher-Ed Extensions
 
 - **[`student_success_advising_uat/`](./student_success_advising_uat/README.md) — Student Success Advising, CRM Case Routing & Automated UAT Suite:** Extends the national 898-institution warehouse with **4,424 verified undergraduate degree-progress records** (`17` academic programs across `5` advising units), structured [Functional Requirements, As-Is/To-Be Workflows & RBAC Specification](./student_success_advising_uat/docs/functional_requirements_and_process_flows.md), deterministic degree-audit early-alert scoring (**`0.9115` ROC-AUC**; **`3.04x` top-decile attrition lift** at **`97.51%` precision**), 6-queue CRM Case Management & Knowledge Base (`KB-101`–`KB-106`) routing (**`2,490` active cases**, **`6,218` TCPA/FERPA-compliant SMS & Email touchpoints**), and **`28/28` (`100%`) automated UAT & RBAC boundary assertions** (`0` unauthorized role leaks).
+- **[`financial_aid_compliance_aws_bi/`](./financial_aid_compliance_aws_bi/README.md) — Financial Aid Compliance, AWS Cloud BI & Automated Reconciliation QA Suite:** Extends the platform with **Terraform** IaC modules (**Amazon S3** compliance lake, **Amazon MSK/Kafka**, **AWS Glue**, **Amazon Redshift Serverless**, **Amazon Athena**), **T-SQL/PL-SQL/Athena/Redshift-compatible SQL** compliance views, **Power BI** semantic model & **Excel** reporting, and **`16/16` (`100%`) automated pre-/post-implementation QA reconciliation checks (`0.00%` variance)** evaluated on **6,272 U.S. Title IV institutions** (**14.47M undergrads**, **25,088 Kafka disbursement & audit events**, **`0.9575` ROC-AUC** 3-year borrower default risk model, **`0.9503` ROC-AUC** earnings-threshold risk model, and **`3.53x` HCM2 anomaly enrichment**).
 
 ## Repository Structure
 
@@ -61,6 +62,14 @@ higher-ed-institutional-quality-benchmarking/
 │   ├── docs/functional_requirements_and_process_flows.md
 │   ├── sql/
 │   └── outputs/
+├── financial_aid_compliance_aws_bi/
+│   ├── README.md
+│   ├── run_pipeline.py
+│   ├── terraform/
+│   ├── sql/
+│   ├── docs/powerbi_semantic_model.md
+│   ├── outputs/
+│   └── tests/test_financial_aid_compliance.py
 └── tests/
     ├── test_benchmarking.py
     └── test_student_success_advising_uat.py
@@ -71,5 +80,6 @@ higher-ed-institutional-quality-benchmarking/
 ```bash
 PYTHONPATH=. python3 src/etl_and_benchmarking.py
 PYTHONPATH=. python3 student_success_advising_uat/run_advising_uat.py
+PYTHONPATH=. python3 financial_aid_compliance_aws_bi/run_pipeline.py
 PYTHONPATH=. python3 -m unittest discover -v
 ```

@@ -1,5 +1,12 @@
 .DS_Store
 __pycache__/
 *.pyc
+.venv/
 outputs/institutional_quality.db
 student_success_advising_uat/outputs/advising_case_uat.db
+financial_aid_compliance_aws_bi/data/raw/*.csv
+financial_aid_compliance_aws_bi/data/raw/*.zip
+financial_aid_compliance_aws_bi/data/raw/__MACOSX/
+financial_aid_compliance_aws_bi/outputs/*.duckdb
+financial_aid_compliance_aws_bi/outputs/*.duckdb.wal
+financial_aid_compliance_aws_bi/outputs/kafka_events_stream.jsonl
